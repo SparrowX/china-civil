@@ -1,0 +1,129 @@
+{
+  "data": "10.6084/m9.figshare.27601341",
+  "archiveFileId": "53005517",
+  "object": "Meta/VA_Name",
+  "rows": {
+    "2002": [
+      [
+        "ID",
+        "增加值",
+        "Value-added"
+      ],
+      [
+        "[[1.]]",
+        "劳动者报酬",
+        "Conpensation of employees"
+      ],
+      [
+        "[[2.]]",
+        "生产税净额",
+        "Net taxes on production"
+      ],
+      [
+        "[[3.]]",
+        "固定资产折旧",
+        "Depreciation on the fixed capital"
+      ],
+      [
+        "[[4.]]",
+        "营业盈余",
+        "Operationg surplus"
+      ],
+      [
+        "[[5.]]",
+        "增加值合计",
+        "Total Value Added"
+      ]
+    ],
+    "2007": [
+      [
+        "ID",
+        "增加值",
+        "Value-added"
+      ],
+      [
+        "[[1.]]",
+        "劳动者报酬",
+        "Conpensation of employees"
+      ],
+      [
+        "[[2.]]",
+        "生产税净额",
+        "Net taxes on production"
+      ],
+      [
+        "[[3.]]",
+        "固定资产折旧",
+        "Depreciation on the fixed capital"
+      ],
+      [
+        "[[4.]]",
+        "营业盈余",
+        "Operationg surplus"
+      ],
+      [
+        "[[5.]]",
+        "增加值合计",
+        "Total Value Added"
+      ]
+    ],
+    "2012": [
+      [
+        "ID",
+        "增加值",
+        "Value-added"
+      ],
+      [
+        "[[1.]]",
+        "劳动者报酬",
+        "Conpensation of employees"
+      ],
+      [
+        "[[2.]]",
+        "生产税净额",
+        "Net taxes on production"
+      ],
+      [
+        "[[3.]]",
+        "固定资产折旧",
+        "Depreciation on the fixed capital"
+      ],
+      [
+        "[[4.]]",
+        "营业盈余",
+        "Operationg surplus"
+      ],
+      [
+        "[[5.]]",
+        "增加值合计",
+        "Total Value Added"
+      ]
+    ],
+    "2017": [
+      [
+        "增加值",
+        "Value-added"
+      ],
+      [
+        "劳动者报酬",
+        "Conpensation of employees"
+      ],
+      [
+        "生产税净额",
+        "Net taxes on production"
+      ],
+      [
+        "固定资产折旧",
+        "Depreciation on the fixed capital"
+      ],
+      [
+        "营业盈余",
+        "Operationg surplus"
+      ],
+      [
+        "增加值合计",
+        "Total Value Added"
+      ]
+    ]
+  }
+}

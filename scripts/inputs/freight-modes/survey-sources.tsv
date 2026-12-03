@@ -1,0 +1,16 @@
+id	title	url	note
+hk-port-2023	香港政府统计处《香港船务统计》2023年第4季，表8.1及8.2	https://www.censtatd.gov.hk/wbr/B1020008/B10200082023QQ04/att/sc/B10200082023QQ04.pdf	内地主要装货港及卸货港；第四季度报告的1–4季合计，原单位千公吨。
+hk-port-2024	香港政府统计处《香港船务统计》2024年第4季，表8.1及8.2	https://www.censtatd.gov.hk/wbr/B1020008/B10200082024QQ04/att/sc/B10200082024QQ04.pdf	内地主要装货港及卸货港；第四季度报告的1–4季合计，原单位千公吨。
+hk-port-2025	香港政府统计处《香港船务统计》2025年第4季，表8.1及8.2	https://www.censtatd.gov.hk/wbr/B1020008/B10200082025QQ04/att/sc/B10200082025QQ04.pdf	内地主要装货港及卸货港；第四季度报告的1–4季合计，原单位千公吨。
+hk-road-2017	香港规划署《北往南来2017》表5.2d	https://www.pland.gov.hk/file/planning_studies/comp_s/nbsb2017/en/NBSB2017.pdf	调查期间日均货车车次，包含南行及北行。按目的地或始发地归类，百位取整。
+hk-road-2021	香港规划署《北往南来2021》表2.6	https://www.pland.gov.hk/file/planning_studies/comp_s/nbsb2021/en/NBSB2021.pdf	调查期间日均货车车次，包含南行及北行。按目的地或始发地归类，百位取整。
+tw-road-2024	交通部统计处《113年汽车货运调查报告》表5（报告第58–61页）	https://www.motc.gov.tw/ch/app/data/doc?detailNo=1389059722430124032&id=56&module=survey&serno=202506300000&type=s	每半年抽样调查自用及营业货车并推估年度货运量；路线货运按业者营运据点编列，同点出发与到达。
+cq-sh-water-2023	重庆市国资委 · 沪渝直达快线2023年度运行数据	https://gzw.cq.gov.cn/gqdj/202401/t20240116_12824721.html	两向全年装载箱量，沪渝直达快线经太仓港。
+cq-sh-water-2025	重庆市政府 · 沪渝直达快线2025上半年运输量	https://admin.cq.gov.cn/zt/yhyshj/zxdt/202508/t20250822_14928056.html	两江新区上半年发运的沪渝直达快线集装箱。
+taicang-water-2025	上海航运交易所 · 苏州港2025年集装箱运输	https://www.sse.net.cn/cninfo/HotInfo/202601/t20260116_1412967.jsp	太仓港区正和国际集装箱码头披露的双向航线年完成量。
+mot-cases-2024	交通运输部、国家铁路局、国铁集团《集装箱铁水联运品牌线路培育典型案例集》（2024）	https://xxgk.mot.gov.cn/jigou/syj/202411/P020241206513167638896.pdf	申报单位报告的具名线路业务量，标箱包括空重箱的情况因线路而异。
+mot-cases-2025	交通运输部、国家铁路局、国铁集团《2025年铁水联运品牌线路培育典型案例集》	https://xxgk.mot.gov.cn/jigou/syj/202510/P020251030612919870942.pdf	取各线路已完成的运量。区分货物吨数、集装箱数及统计期间。
+suz-road-202510	苏州工业园区管委会 · 前置货站出口业务量	https://www.sipac.gov.cn/szgyyq/mtjj/202511/46433789b5b341d8888aa319f1169fd0.shtml	苏州前置货站至上海浦东机场的监管车承运拟空运出口货物。
+suz-road-2026a	苏州市政府 · 上海机场—苏州前置货站运营一周年	https://www.suzhou.gov.cn/szsrmzf/szyw/202604/24d4ee2ff36d45f6a143d2656573d509.shtml	苏州工业园区海关公布该站投运一周年操作货物重量。
+suz-road-2026b	苏州市政府 · 苏州前置货站出口货重	https://www.suzhou.gov.cn/szsrmzf/szyw/202609/b41a5f24e8fd45439fbab033fe3b922c.shtml	截至9月13日的2026年年内累计出口货重。
+song-road-2026	上海市交通委员会 · 上海机场前置货站业务量	https://jtw.sh.gov.cn/xwfb2/20260403/469b4b4ad7f8436ba7baaab26545887c.html	松江综保区前置货站的跨境出口货物通过地面接驳运往浦东机场。

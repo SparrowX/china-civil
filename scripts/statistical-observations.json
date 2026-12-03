@@ -1,0 +1,1439 @@
+{
+  "provinces": [
+    {
+      "id": "000000",
+      "name": "全国",
+      "en": "National Total",
+      "pop": 140828,
+      "urbanization": 67,
+      "gdp": 1349084,
+      "sectorValues": [
+        91414,
+        492087,
+        765583
+      ],
+      "gdpPerCapita": 95749
+    },
+    {
+      "id": "110000",
+      "name": "北京",
+      "en": "Beijing",
+      "pop": 2183,
+      "urbanization": 88.2,
+      "gdp": 49843,
+      "sectorValues": [
+        116,
+        7227,
+        42500
+      ],
+      "gdpPerCapita": 228167
+    },
+    {
+      "id": "120000",
+      "name": "天津",
+      "en": "Tianjin",
+      "pop": 1364,
+      "urbanization": 86,
+      "gdp": 18024,
+      "sectorValues": [
+        284,
+        6214,
+        11526
+      ],
+      "gdpPerCapita": 132143
+    },
+    {
+      "id": "130000",
+      "name": "河北",
+      "en": "Hebei",
+      "pop": 7378,
+      "urbanization": 63.4,
+      "gdp": 47527,
+      "sectorValues": [
+        4522,
+        17471,
+        25534
+      ],
+      "gdpPerCapita": 64352
+    },
+    {
+      "id": "140000",
+      "name": "山西",
+      "en": "Shanxi",
+      "pop": 3446,
+      "urbanization": 66.3,
+      "gdp": 25495,
+      "sectorValues": [
+        1393,
+        11022,
+        13081
+      ],
+      "gdpPerCapita": 73769
+    },
+    {
+      "id": "150000",
+      "name": "内蒙古",
+      "en": "Inner Mongolia",
+      "pop": 2388,
+      "urbanization": 70.7,
+      "gdp": 26315,
+      "sectorValues": [
+        2873,
+        11604,
+        11838
+      ],
+      "gdpPerCapita": 110011
+    },
+    {
+      "id": "210000",
+      "name": "辽宁",
+      "en": "Liaoning",
+      "pop": 4155,
+      "urbanization": 74.2,
+      "gdp": 32613,
+      "sectorValues": [
+        2566,
+        11503,
+        18544
+      ],
+      "gdpPerCapita": 78236
+    },
+    {
+      "id": "220000",
+      "name": "吉林",
+      "en": "Jilin",
+      "pop": 2317,
+      "urbanization": 65.8,
+      "gdp": 14361,
+      "sectorValues": [
+        1590,
+        4578,
+        8194
+      ],
+      "gdpPerCapita": 61689
+    },
+    {
+      "id": "230000",
+      "name": "黑龙江",
+      "en": "Heilongjiang",
+      "pop": 3029,
+      "urbanization": 68.1,
+      "gdp": 16477,
+      "sectorValues": [
+        3203,
+        4147,
+        9126
+      ],
+      "gdpPerCapita": 54102
+    },
+    {
+      "id": "310000",
+      "name": "上海",
+      "en": "Shanghai",
+      "pop": 2480,
+      "urbanization": 89.9,
+      "gdp": 53927,
+      "sectorValues": [
+        100,
+        11638,
+        42189
+      ],
+      "gdpPerCapita": 217140
+    },
+    {
+      "id": "320000",
+      "name": "江苏",
+      "en": "Jiangsu",
+      "pop": 8526,
+      "urbanization": 75.5,
+      "gdp": 137008,
+      "sectorValues": [
+        5245,
+        59180,
+        72583
+      ],
+      "gdpPerCapita": 160694
+    },
+    {
+      "id": "330000",
+      "name": "浙江",
+      "en": "Zhejiang",
+      "pop": 6670,
+      "urbanization": 75.5,
+      "gdp": 90131,
+      "sectorValues": [
+        2586,
+        34783,
+        52761
+      ],
+      "gdpPerCapita": 135565
+    },
+    {
+      "id": "340000",
+      "name": "安徽",
+      "en": "Anhui",
+      "pop": 6123,
+      "urbanization": 62.6,
+      "gdp": 50625,
+      "sectorValues": [
+        3566,
+        19608,
+        27452
+      ],
+      "gdpPerCapita": 82694
+    },
+    {
+      "id": "350000",
+      "name": "福建",
+      "en": "Fujian",
+      "pop": 4193,
+      "urbanization": 71.8,
+      "gdp": 57761,
+      "sectorValues": [
+        3288,
+        24713,
+        29760
+      ],
+      "gdpPerCapita": 137920
+    },
+    {
+      "id": "360000",
+      "name": "江西",
+      "en": "Jiangxi",
+      "pop": 4502,
+      "urbanization": 63.8,
+      "gdp": 34203,
+      "sectorValues": [
+        2605,
+        13689,
+        17909
+      ],
+      "gdpPerCapita": 75862
+    },
+    {
+      "id": "370000",
+      "name": "山东",
+      "en": "Shandong",
+      "pop": 10080,
+      "urbanization": 66.5,
+      "gdp": 98566,
+      "sectorValues": [
+        6617,
+        39609,
+        52340
+      ],
+      "gdpPerCapita": 97575
+    },
+    {
+      "id": "410000",
+      "name": "河南",
+      "en": "Henan",
+      "pop": 9785,
+      "urbanization": 59.2,
+      "gdp": 63590,
+      "sectorValues": [
+        5491,
+        24346,
+        33752
+      ],
+      "gdpPerCapita": 64888
+    },
+    {
+      "id": "420000",
+      "name": "湖北",
+      "en": "Hubei",
+      "pop": 5834,
+      "urbanization": 66.4,
+      "gdp": 60013,
+      "sectorValues": [
+        5462,
+        21574,
+        32977
+      ],
+      "gdpPerCapita": 102832
+    },
+    {
+      "id": "430000",
+      "name": "湖南",
+      "en": "Hunan",
+      "pop": 6539,
+      "urbanization": 62.1,
+      "gdp": 53231,
+      "sectorValues": [
+        4900,
+        19535,
+        28797
+      ],
+      "gdpPerCapita": 81225
+    },
+    {
+      "id": "440000",
+      "name": "广东",
+      "en": "Guangdong",
+      "pop": 12780,
+      "urbanization": 75.9,
+      "gdp": 141634,
+      "sectorValues": [
+        5837,
+        54366,
+        81431
+      ],
+      "gdpPerCapita": 111146
+    },
+    {
+      "id": "450000",
+      "name": "广西",
+      "en": "Guangxi",
+      "pop": 5013,
+      "urbanization": 57.4,
+      "gdp": 28649,
+      "sectorValues": [
+        4752,
+        9301,
+        14597
+      ],
+      "gdpPerCapita": 57071
+    },
+    {
+      "id": "460000",
+      "name": "海南",
+      "en": "Hainan",
+      "pop": 1048,
+      "urbanization": 63.1,
+      "gdp": 7936,
+      "sectorValues": [
+        1628,
+        1498,
+        4810
+      ],
+      "gdpPerCapita": 75903
+    },
+    {
+      "id": "500000",
+      "name": "重庆",
+      "en": "Chongqing",
+      "pop": 3190,
+      "urbanization": 72.1,
+      "gdp": 32193,
+      "sectorValues": [
+        2136,
+        11691,
+        18367
+      ],
+      "gdpPerCapita": 100903
+    },
+    {
+      "id": "510000",
+      "name": "四川",
+      "en": "Sichuan",
+      "pop": 8364,
+      "urbanization": 60.1,
+      "gdp": 64697,
+      "sectorValues": [
+        5620,
+        22817,
+        36260
+      ],
+      "gdpPerCapita": 77333
+    },
+    {
+      "id": "520000",
+      "name": "贵州",
+      "en": "Guizhou",
+      "pop": 3860,
+      "urbanization": 56.7,
+      "gdp": 22667,
+      "sectorValues": [
+        2972,
+        7098,
+        12598
+      ],
+      "gdpPerCapita": 58685
+    },
+    {
+      "id": "530000",
+      "name": "云南",
+      "en": "Yunnan",
+      "pop": 4655,
+      "urbanization": 54.1,
+      "gdp": 31534,
+      "sectorValues": [
+        4193,
+        10330,
+        17011
+      ],
+      "gdpPerCapita": 67612
+    },
+    {
+      "id": "540000",
+      "name": "西藏",
+      "en": "Xizang",
+      "pop": 370,
+      "urbanization": 39.7,
+      "gdp": 2765,
+      "sectorValues": [
+        248,
+        1016,
+        1501
+      ],
+      "gdpPerCapita": 75237
+    },
+    {
+      "id": "610000",
+      "name": "陕西",
+      "en": "Shaanxi",
+      "pop": 3953,
+      "urbanization": 66.1,
+      "gdp": 35539,
+      "sectorValues": [
+        2622,
+        14519,
+        18398
+      ],
+      "gdpPerCapita": 89915
+    },
+    {
+      "id": "620000",
+      "name": "甘肃",
+      "en": "Gansu",
+      "pop": 2458,
+      "urbanization": 56.8,
+      "gdp": 13003,
+      "sectorValues": [
+        1622,
+        4436,
+        6945
+      ],
+      "gdpPerCapita": 52825
+    },
+    {
+      "id": "630000",
+      "name": "青海",
+      "en": "Qinghai",
+      "pop": 593,
+      "urbanization": 63.9,
+      "gdp": 3951,
+      "sectorValues": [
+        359,
+        1662,
+        1929
+      ],
+      "gdpPerCapita": 66568
+    },
+    {
+      "id": "640000",
+      "name": "宁夏",
+      "en": "Ningxia",
+      "pop": 729,
+      "urbanization": 68.2,
+      "gdp": 5503,
+      "sectorValues": [
+        451,
+        2335,
+        2716
+      ],
+      "gdpPerCapita": 75484
+    },
+    {
+      "id": "650000",
+      "name": "新疆",
+      "en": "Xinjiang",
+      "pop": 2623,
+      "urbanization": 60.4,
+      "gdp": 20534,
+      "sectorValues": [
+        2572,
+        8136,
+        9826
+      ],
+      "gdpPerCapita": 78660
+    }
+  ],
+  "cities": [
+    {
+      "id": "shanghai",
+      "name": "上海",
+      "provinceId": "310000",
+      "lon": 121.434559,
+      "lat": 31.218398,
+      "gdp": 53926.7,
+      "pop": 2480.26,
+      "shares": [
+        0.2,
+        21.6,
+        78.2
+      ],
+      "gazette": "https://tjj.sh.gov.cn/tjgb/20250324/a7fe18c6d5c24d66bfca89c5bb4cdcfb.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 88366,
+      "specialty": "金融与航运",
+      "district": "港口",
+      "description": "上海港全年完成 5150.63 万标准箱，金融业增加值为 8072.73 亿元。"
+    },
+    {
+      "id": "beijing",
+      "name": "北京",
+      "provinceId": "110000",
+      "lon": 116.394201,
+      "lat": 39.90172,
+      "gdp": 49843.1,
+      "pop": 2183.2,
+      "shares": [
+        0.2,
+        14.5,
+        85.3
+      ],
+      "gazette": "https://tjj.beijing.gov.cn/tjsj_31433/sjjd_31444/202503/t20250319_4038768.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 85415,
+      "extra": [
+        "beijing-software"
+      ],
+      "specialty": "软件与信息服务",
+      "district": "学院",
+      "description": "信息传输、软件和信息技术服务业贡献 11068.8 亿元增加值，约占全市 GDP 的 22%。"
+    },
+    {
+      "id": "shenzhen",
+      "name": "深圳",
+      "provinceId": "440000",
+      "lon": 114.061154,
+      "lat": 22.548097,
+      "gdp": 36801.9,
+      "pop": 1798.95,
+      "shares": [
+        0.1,
+        37.8,
+        62.1
+      ],
+      "gazette": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tjsj/tjgb/content/post_12190855.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 81123,
+      "specialty": "电子信息制造",
+      "district": "工业区",
+      "description": "在规上工业十大行业中，计算机、通信和其他电子设备制造业的增加值居首。高技术制造业占规上工业增加值的 58.2%。"
+    },
+    {
+      "id": "chongqing",
+      "name": "重庆",
+      "provinceId": "500000",
+      "lon": 106.593036,
+      "lat": 29.566923,
+      "gdp": 32193.2,
+      "pop": 3190.47,
+      "shares": [
+        6.6,
+        36.3,
+        57.1
+      ],
+      "gazette": "https://cq.gov.cn/zwgk/zfxxgkml/sjfb_120853/tjgb/202505/t20250523_14650426.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 39713,
+      "extra": [
+        "cq-cars"
+      ],
+      "specialty": "新能源汽车",
+      "district": "工业区",
+      "description": "重庆全年生产新能源汽车约 95.3 万辆。"
+    },
+    {
+      "id": "guangzhou",
+      "name": "广州",
+      "provinceId": "440000",
+      "lon": 113.261785,
+      "lat": 23.124723,
+      "gdp": 31032.5,
+      "pop": 1897.8,
+      "shares": [
+        1.1,
+        25.3,
+        73.7
+      ],
+      "gazette": "https://tjj.gz.gov.cn/stats_newtjyw/tjsj/tjgb/qstjgb/content/mpost_10203416.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": null,
+      "specialty": "海港商贸",
+      "district": "港口",
+      "description": "全年港口货物吞吐量为 6.87 亿吨，商品进出口总值达到 11238.38 亿元。"
+    },
+    {
+      "id": "suzhou",
+      "name": "苏州",
+      "provinceId": "320000",
+      "lon": 120.618071,
+      "lat": 31.302424,
+      "gdp": 26727,
+      "pop": 1298.7,
+      "shares": [
+        0.8,
+        46.8,
+        52.4
+      ],
+      "gazette": "https://tjj.suzhou.gov.cn/sztjj/tjgb/202504/c77512c90a144784beba4870a6b5cc0d.shtml",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 77524,
+      "specialty": "电子设备制造",
+      "district": "工业区",
+      "description": "计算机、通信和其他电子设备制造业产值同比增长 9.2%，全市第二产业占 GDP 的 46.8%。"
+    },
+    {
+      "id": "chengdu",
+      "name": "成都",
+      "provinceId": "510000",
+      "lon": 104.068074,
+      "lat": 30.671946,
+      "gdp": 23511.3,
+      "pop": 2147.4,
+      "shares": [
+        2.3,
+        28.7,
+        69
+      ],
+      "gazette": "https://finance.sina.com.cn/jjxw/2025-03-28/doc-inercrkc7695049.shtml",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 52024,
+      "specialty": "电子信息产业",
+      "district": "工业区",
+      "description": "成都市统计公报记录的重点产业中，电子信息产业增加值同比增长 2.5%。"
+    },
+    {
+      "id": "hangzhou",
+      "name": "杭州",
+      "provinceId": "330000",
+      "lon": 120.168073,
+      "lat": 30.25192,
+      "gdp": 21860,
+      "pop": 1262.4,
+      "shares": [
+        1.7,
+        25.3,
+        73
+      ],
+      "gazette": "https://www.hhtz.gov.cn/art/2025/3/14/art_1229574516_4337326.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 76777,
+      "extra": [
+        "hangzhou-digital"
+      ],
+      "specialty": "数字经济",
+      "district": "学院",
+      "description": "数字经济核心产业创造了 6305 亿元增加值，占全市 GDP 的 28.8%。"
+    },
+    {
+      "id": "wuhan",
+      "name": "武汉",
+      "provinceId": "420000",
+      "lon": 114.268071,
+      "lat": 30.581977,
+      "gdp": 21106.23,
+      "pop": 1380.91,
+      "shares": [
+        2.4,
+        31.2,
+        66.4
+      ],
+      "gazette": "https://tjj.wuhan.gov.cn/tjfw/tjgb/202503/t20250327_2558447.shtml",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 59732,
+      "extra": [
+        "wuhan-optics"
+      ],
+      "specialty": "光电子信息",
+      "district": "学院",
+      "description": "东湖高新区光电子信息产业营收超过 6000 亿元。全市高新技术产业增加值为 6414.42 亿元，占 GDP 的 30.4%。"
+    },
+    {
+      "id": "nanjing",
+      "name": "南京",
+      "provinceId": "320000",
+      "lon": 118.778029,
+      "lat": 32.051965,
+      "gdp": 18500.8,
+      "pop": 957.7,
+      "shares": [
+        1.8,
+        31.5,
+        66.7
+      ],
+      "gazette": "https://tjj.nanjing.gov.cn/bmfw/njsj/202504/t20250401_5108490.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 75180,
+      "specialty": "现代服务",
+      "district": "商业中心",
+      "description": "第三产业增加值达到 12338.8 亿元，占全市 GDP 的 66.7%。"
+    },
+    {
+      "id": "ningbo",
+      "name": "宁波",
+      "provinceId": "330000",
+      "lon": 121.548092,
+      "lat": 29.881917,
+      "gdp": 18147.7,
+      "pop": 977.7,
+      "shares": [
+        2.5,
+        43.4,
+        54.1
+      ],
+      "gazette": "https://zjzd.stats.gov.cn/gjtjjnbdcd/dcfb/art/2025/art_55a7f3728c094536a389fd794bf51c51.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 74806,
+      "specialty": "大宗货运",
+      "district": "港口",
+      "description": "宁波港域全年装卸铁矿石 11267.6 万吨、原油 5423.3 万吨。"
+    },
+    {
+      "id": "tianjin",
+      "name": "天津",
+      "provinceId": "120000",
+      "lon": 117.196607,
+      "lat": 39.082772,
+      "gdp": 18024.3,
+      "pop": 1364,
+      "shares": [
+        1.6,
+        34.5,
+        63.9
+      ],
+      "gazette": "https://www.tj.gov.cn/sq/tjgb/202503/t20250324_6890361.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 53581,
+      "specialty": "集装箱航运",
+      "district": "港口",
+      "description": "天津港集装箱吞吐量达 2329.05 万标准箱，港口货物吞吐量为 5.79 亿吨。"
+    },
+    {
+      "id": "qingdao",
+      "name": "青岛",
+      "provinceId": "370000",
+      "lon": 120.328063,
+      "lat": 36.091925,
+      "gdp": 16719.5,
+      "pop": 1044.25,
+      "shares": [
+        3,
+        34.2,
+        62.8
+      ],
+      "gazette": "https://epaper.qingdaonews.com/qdrb/resfile/2025-04-08/06/qdrb2025040806.pdf",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 59922,
+      "specialty": "集装箱航运",
+      "district": "港口",
+      "description": "青岛全市港口全年完成集装箱吞吐量 3087.4 万标准箱。"
+    },
+    {
+      "id": "wuxi",
+      "name": "无锡",
+      "provinceId": "320000",
+      "lon": 120.298039,
+      "lat": 31.581942,
+      "gdp": 16263.3,
+      "pop": 750.5,
+      "shares": [
+        0.9,
+        47.4,
+        51.7
+      ],
+      "gazette": "https://www.wuxi.gov.cn/doc/2025/04/28/4554447.shtml",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 72232,
+      "specialty": "工业制造",
+      "district": "工业区",
+      "description": "每 100 元地区生产总值中，约有 47.4 元来自第二产业。"
+    },
+    {
+      "id": "changsha",
+      "name": "长沙",
+      "provinceId": "430000",
+      "lon": 112.968047,
+      "lat": 28.201916,
+      "gdp": 15268.8,
+      "pop": 1061.65,
+      "shares": [
+        3.2,
+        35.7,
+        61.1
+      ],
+      "gazette": "https://tjj.hunan.gov.cn/tjfx/tjgb/szgb/zss_1/202505/t20250516_33673433.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 63660,
+      "extra": [
+        "changsha-machines"
+      ],
+      "specialty": "工程机械",
+      "district": "工业区",
+      "description": "长沙市工信局统计，2024 年前三季度全市工程机械产业规模超过 1800 亿元。"
+    },
+    {
+      "id": "zhengzhou",
+      "name": "郑州",
+      "provinceId": "410000",
+      "lon": 113.663147,
+      "lat": 34.756942,
+      "gdp": 14532.1,
+      "pop": 1308.6,
+      "shares": [
+        1.3,
+        37.7,
+        61
+      ],
+      "gazette": "https://tjj.zhengzhou.gov.cn/tjgb/9230847.jhtml",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 45994.2,
+      "specialty": "综合货运",
+      "district": "商业中心",
+      "description": "全年货运量为 2.41 亿吨，其中公路货运 2.26 亿吨，航空货运 42 万吨。"
+    },
+    {
+      "id": "fuzhou",
+      "name": "福州",
+      "provinceId": "350000",
+      "lon": 119.2981,
+      "lat": 26.081942,
+      "gdp": 14236.8,
+      "pop": 850.1,
+      "shares": [
+        5.1,
+        36,
+        58.9
+      ],
+      "gazette": "https://www.fuzhou.gov.cn/zwgk/tjxx/ndbg/202504/t20250403_4999354.htm",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 51460,
+      "specialty": "电子设备制造",
+      "district": "工业区",
+      "description": "规上计算机、通信和其他电子设备制造业增加值同比增长 12.0%。"
+    },
+    {
+      "id": "jinan",
+      "name": "济南",
+      "provinceId": "370000",
+      "lon": 116.993073,
+      "lat": 36.676928,
+      "gdp": 13527.6,
+      "pop": 951.5,
+      "shares": [
+        3.3,
+        33.4,
+        63.3
+      ],
+      "gazette": "https://jntj.jinan.gov.cn/col18254/art/2025/art_18254_4754709.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 54390,
+      "specialty": "现代服务",
+      "district": "商业中心",
+      "description": "第三产业增加值为 8568.4 亿元，占全市 GDP 的 63.3%。"
+    },
+    {
+      "id": "hefei",
+      "name": "合肥",
+      "provinceId": "340000",
+      "lon": 117.278068,
+      "lat": 31.851977,
+      "gdp": 13507.7,
+      "pop": 1000.2,
+      "shares": [
+        2.5,
+        36.7,
+        60.7
+      ],
+      "gazette": "https://www.zgcounty.com/wap/news/67330.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 55832,
+      "specialty": "新能源汽车",
+      "district": "工业区",
+      "description": "全年新能源汽车产量达到 137.61 万辆，占全国的 10.5%。"
+    },
+    {
+      "id": "foshan",
+      "name": "佛山",
+      "provinceId": "440000",
+      "lon": 113.13148,
+      "lat": 23.02677,
+      "gdp": 13361.9,
+      "pop": 969.89,
+      "shares": [
+        1.8,
+        50.3,
+        47.9
+      ],
+      "gazette": "https://www.foshan.gov.cn/attachment/0/537/537176/6564843.pdf",
+      "geoNamesId": 1811103,
+      "yearbookAggregate": true,
+      "disposableIncome": 68862,
+      "specialty": "工业制造",
+      "district": "工业区",
+      "description": "第二产业占全市 GDP 的 50.3%，其占比超过第三产业的 47.9%。"
+    },
+    {
+      "id": "xian",
+      "name": "西安",
+      "provinceId": "610000",
+      "lon": 108.89305,
+      "lat": 34.276971,
+      "gdp": 13317.8,
+      "pop": 1316.76,
+      "shares": [
+        2.4,
+        29.1,
+        68.5
+      ],
+      "gazette": "https://tjj.xa.gov.cn/web_files/tjj/file/2025/04/15/202504150918368381892.pdf",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 45082,
+      "specialty": "新能源汽车",
+      "district": "工业区",
+      "description": "规上企业全年生产新能源汽车 112.43 万辆，比上年增长 14.3%。"
+    },
+    {
+      "id": "quanzhou",
+      "name": "泉州",
+      "provinceId": "350000",
+      "lon": 118.578041,
+      "lat": 24.901962,
+      "gdp": 13094.9,
+      "pop": 891.4,
+      "shares": [
+        2,
+        51.8,
+        46.2
+      ],
+      "gazette": "https://tjj.quanzhou.gov.cn/tjzl/tjgb/202503/t20250331_3153820.htm",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 52214,
+      "specialty": "纺织鞋服",
+      "district": "工业区",
+      "description": "纺织业增加值增长 12.1%，皮革、毛皮、羽毛及其制品和制鞋业增加值增长 15.1%。"
+    },
+    {
+      "id": "nantong",
+      "name": "南通",
+      "provinceId": "320000",
+      "lon": 120.87472,
+      "lat": 32.03028,
+      "gdp": 12421.9,
+      "pop": 775,
+      "shares": [
+        4.3,
+        47.5,
+        48.2
+      ],
+      "gazette": "https://tjgb.hongheiku.com/djs/57961.html",
+      "geoNamesId": 1799722,
+      "yearbookAggregate": true,
+      "disposableIncome": 54641,
+      "specialty": "船舶与海工",
+      "district": "港口",
+      "description": "船舶及海工平台出口额同比增长 86.2%，纺织服装出口额增长 6.8%。"
+    },
+    {
+      "id": "dongguan",
+      "name": "东莞",
+      "provinceId": "440000",
+      "lon": 113.750474,
+      "lat": 23.021537,
+      "gdp": 12282.2,
+      "pop": 1057.08,
+      "shares": [
+        0.3,
+        55.4,
+        44.3
+      ],
+      "gazette": "https://tjj.dg.gov.cn/zfxxgkml/tjxx/content/post_4373918.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 68308,
+      "specialty": "电子信息制造",
+      "district": "工业区",
+      "description": "电子信息制造业是本地五大支柱产业之一。高端电子信息制造业增加值同比增长 17.7%。"
+    },
+    {
+      "id": "changzhou",
+      "name": "常州",
+      "provinceId": "320000",
+      "lon": 119.95401,
+      "lat": 31.77359,
+      "gdp": 10813.6,
+      "pop": 538.6,
+      "shares": [
+        1.7,
+        47.5,
+        50.8
+      ],
+      "gazette": "https://tjj.changzhou.gov.cn/content/suitable/show?catid=24519&id=28588",
+      "geoNamesId": 1815456,
+      "yearbookAggregate": true,
+      "disposableIncome": 65665,
+      "specialty": "新能源装备",
+      "district": "工业区",
+      "description": "新能源产业规模超过 8500 亿元，整车产量接近 80 万辆。"
+    },
+    {
+      "id": "yantai",
+      "name": "烟台",
+      "provinceId": "370000",
+      "lon": 121.398075,
+      "lat": 37.532354,
+      "gdp": 10782.8,
+      "pop": 703.52,
+      "shares": [
+        6.3,
+        42.6,
+        51.1
+      ],
+      "gazette": "https://www.yantai.gov.cn/art/2025/4/9/art_43176_3248210.html",
+      "geoNamesId": null,
+      "yearbookAggregate": true,
+      "disposableIncome": 50858,
+      "specialty": "化工制造",
+      "district": "工业区",
+      "description": "规上化学原料和化学制品制造业增加值同比增长 12.4%。"
+    },
+    {
+      "id": "lhasa",
+      "name": "拉萨",
+      "provinceId": "540000",
+      "lon": 91.10001,
+      "lat": 29.645024,
+      "gdp": 990.04,
+      "pop": 87.64,
+      "shares": [
+        3.4,
+        39,
+        57.6
+      ],
+      "gazette": "https://tjj.lasa.gov.cn/tjj/tjgb/202504/7a535618dbfa409fb68c93867d13a334.shtml",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "specialty": "高原文旅",
+      "district": "剧院广场",
+      "description": "全年接待国内外游客 4324.44 万人次，实现旅游总收入 529.28 亿元。"
+    },
+    {
+      "id": "urumqi",
+      "name": "乌鲁木齐",
+      "provinceId": "650000",
+      "lon": 87.57306,
+      "lat": 43.806958,
+      "gdp": 4502.16,
+      "pop": 412.84,
+      "shares": [
+        0.7,
+        29.5,
+        69.8
+      ],
+      "gazette": "https://www.wlmq.gov.cn/wlmqs/c119359/202504/0e8ee60b2c264168af822ad14a49a7d1.shtml",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "specialty": "铁路货运",
+      "district": "商业中心",
+      "description": "全年铁路货运周转量为 168.68 亿吨公里，占全市货运周转量的一半以上。"
+    },
+    {
+      "id": "xining",
+      "name": "西宁",
+      "provinceId": "630000",
+      "lon": 101.768059,
+      "lat": 36.621944,
+      "gdp": 1862.09,
+      "pop": 247.69,
+      "shares": [
+        3,
+        39,
+        58
+      ],
+      "gazette": "https://www.xining.gov.cn.wsyby.8686c.com/zwgk/fdzdgknr/tjgb/202504/P020250429337463214770.pdf",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "specialty": "高原工商业",
+      "district": "工业区",
+      "description": "第二产业增加值为 725.97 亿元，占全市 GDP 约 39%。"
+    },
+    {
+      "id": "lanzhou",
+      "name": "兰州",
+      "provinceId": "620000",
+      "lon": 103.790054,
+      "lat": 36.057974,
+      "gdp": 3742.3,
+      "pop": 443.65,
+      "shares": [
+        2,
+        33.1,
+        64.9
+      ],
+      "gazette": "https://www.gsei.com.cn/html/1288/2025-10-13/content-626780.html",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "specialty": "区域服务",
+      "district": "商业中心",
+      "description": "全市第三产业贡献了 64.9% 的地区生产总值。"
+    },
+    {
+      "id": "yinchuan",
+      "name": "银川",
+      "provinceId": "640000",
+      "lon": 106.271092,
+      "lat": 38.46992,
+      "gdp": 2939.53,
+      "pop": 291.47,
+      "shares": [
+        3.5,
+        46.7,
+        49.8
+      ],
+      "gazette": "https://www.yinchuan.gov.cn/xxgk/bmxxgkml/stjj/xxgkml_2517/tjxx_7670/tjgb_7671/202504/t20250430_4897469.html",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "specialty": "工业生产",
+      "district": "工业区",
+      "description": "第二产业贡献全市 46.7% 的地区生产总值，与服务业的 49.8% 接近。"
+    },
+    {
+      "id": "hohhot",
+      "name": "呼和浩特",
+      "provinceId": "150000",
+      "lon": 111.65805,
+      "lat": 40.821921,
+      "gdp": 4107.08,
+      "pop": 363.94,
+      "shares": [
+        4.2,
+        31.3,
+        64.5
+      ],
+      "gazette": "https://static.0471tv.org.cn/rb/pc/con/202504/03/content_82339.html",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "specialty": "区域商贸服务",
+      "district": "商业中心",
+      "description": "第三产业增加值为 2649.49 亿元，占全市 GDP 约 64.5%。"
+    },
+    {
+      "id": "harbin",
+      "name": "哈尔滨",
+      "provinceId": "230000",
+      "lon": 126.648039,
+      "lat": 45.75193,
+      "gdp": 6016.3,
+      "pop": 985.8,
+      "shares": [
+        9,
+        23.7,
+        67.3
+      ],
+      "gazette": "https://www.zgtjnj.org/tjgbimg/2025/2024%E5%B9%B4%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E5%92%8C%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5.pdf",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "extra": [
+        "harbin-residents"
+      ],
+      "specialty": "冰雪文旅",
+      "district": "剧院广场",
+      "description": "年末全市有 10 家 S 级滑雪场。全年各类游客共 17908.7 万人次。"
+    },
+    {
+      "id": "kunming",
+      "name": "昆明",
+      "provinceId": "530000",
+      "lon": 102.69744,
+      "lat": 25.042859,
+      "gdp": 8275.22,
+      "pop": 868.7,
+      "shares": [
+        4.1,
+        29.5,
+        66.4
+      ],
+      "gazette": "https://zgrkk.com/pdf/65777/1752845498-4118400.pdf",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "specialty": "鲜切花种植",
+      "district": "农场",
+      "description": "全市全年鲜切花产量为 83.48 亿枝，同比增长 18.3%。"
+    },
+    {
+      "id": "nanning",
+      "name": "南宁",
+      "provinceId": "450000",
+      "lon": 108.318099,
+      "lat": 22.821934,
+      "gdp": 5995.36,
+      "pop": 897.19,
+      "shares": [
+        11.3,
+        19.3,
+        69.4
+      ],
+      "gazette": "https://zgrkk.com/reports/228.html",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "specialty": "农业与服务",
+      "district": "商业中心",
+      "description": "第一产业增加值为 678.26 亿元，第三产业增加值为 4161.81 亿元。"
+    },
+    {
+      "id": "haikou",
+      "name": "海口",
+      "provinceId": "460000",
+      "lon": 110.34651,
+      "lat": 20.03421,
+      "gdp": 2470.63,
+      "pop": 303.14,
+      "shares": [
+        4.6,
+        17,
+        78.4
+      ],
+      "gazette": "https://szb.hkwb.net/epaper/read.do?eid=149496&iid=12883&m=i&sid=961818",
+      "geoNamesId": 1809078,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "extra": [
+        "haikou-residents"
+      ],
+      "specialty": "现代服务",
+      "district": "商业中心",
+      "description": "第三产业占全市 GDP 的 78.4%，第二产业占 17.0%。"
+    },
+    {
+      "id": "taiyuan",
+      "name": "太原",
+      "provinceId": "140000",
+      "lon": 112.543112,
+      "lat": 37.876958,
+      "gdp": 5418.87,
+      "pop": 551.47,
+      "shares": [
+        0.9,
+        30.7,
+        68.4
+      ],
+      "gazette": "https://maptable.com/tjgb/2024/%E5%B1%B1%E8%A5%BF%E7%9C%81/%E5%A4%AA%E5%8E%9F%E5%B8%82/report/shan-xi-sheng-tai-yuan-shi-2024-nian-guo-min-jing-ji-he-she-hui-fa-zhan-tong-ji-gong-bao-2",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "specialty": "区域服务",
+      "district": "商业中心",
+      "description": "第三产业占全市 GDP 的 68.4%，第二产业占 30.7%。"
+    },
+    {
+      "id": "changchun",
+      "name": "长春",
+      "provinceId": "220000",
+      "lon": 125.338042,
+      "lat": 43.866954,
+      "gdp": 7632.19,
+      "pop": 908.51,
+      "shares": [
+        6.6,
+        35.4,
+        58
+      ],
+      "gazette": "https://tjj.jl.gov.cn/tjsj/tjgb/ndgb/202508/t20250806_3488044.html",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "specialty": "汽车制造",
+      "district": "工业区",
+      "description": "全市全年生产汽车 150.52 万辆，其中基本型乘用车约 73 万辆。"
+    },
+    {
+      "id": "guiyang",
+      "name": "贵阳",
+      "provinceId": "520000",
+      "lon": 106.718093,
+      "lat": 26.581989,
+      "gdp": 5777.41,
+      "pop": 660.25,
+      "shares": [
+        3.7,
+        30.1,
+        66.2
+      ],
+      "gazette": "https://www.sohu.com/a/878616219_119665",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "extra": [
+        "gy-software"
+      ],
+      "specialty": "大数据与软件",
+      "district": "学院",
+      "description": "贵阳贵安规上互联网及相关服务业、软件和信息技术服务业合计营收 818.61 亿元。该项产业指标覆盖贵阳贵安。"
+    },
+    {
+      "id": "shenyang",
+      "name": "沈阳",
+      "provinceId": "210000",
+      "lon": 123.448028,
+      "lat": 41.806925,
+      "gdp": 9027.1,
+      "pop": 924.3,
+      "shares": [
+        3.6,
+        35.1,
+        61.3
+      ],
+      "gazette": "https://www.shenyang.gov.cn/zwgk/fdzdgknr/tjxx/tjgb/202504/t20250423_4841162.html",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "specialty": "装备制造",
+      "district": "工业区",
+      "description": "全市规上通用设备制造业增加值增长 15.4%，专用设备制造业增加值增长 21.6%。"
+    },
+    {
+      "id": "shijiazhuang",
+      "name": "石家庄",
+      "provinceId": "130000",
+      "lon": 114.478032,
+      "lat": 38.05196,
+      "gdp": 8203.4,
+      "pop": 1124.66,
+      "shares": [
+        7,
+        28.9,
+        64.1
+      ],
+      "gazette": "https://tjj.sjz.gov.cn/columns/940d701f-5e56-4f5d-9ece-7968f6354993/202504/21/532bbdcb-5bc2-4a48-b7b5-924197eba85c.html?temp=2026",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "extra": [
+        "sjz-medicine"
+      ],
+      "specialty": "生物医药",
+      "district": "学院",
+      "description": "全市生物医药产业营业收入达到 1257 亿元。此处市域 GDP 和常住人口按照统计公报口径含辛集市。"
+    },
+    {
+      "id": "nanchang",
+      "name": "南昌",
+      "provinceId": "360000",
+      "lon": 115.87805,
+      "lat": 28.681938,
+      "gdp": 7800.37,
+      "pop": 667.04,
+      "shares": [
+        3.3,
+        41.9,
+        54.8
+      ],
+      "gazette": "https://www.nc.gov.cn/ncszf/tjgb2/202504/9c9970f1d6a8479993281c7fca862881.shtml",
+      "geoNamesId": null,
+      "yearbookAggregate": false,
+      "disposableIncome": null,
+      "extra": [
+        "nanchang-residents",
+        "nanchang-economy"
+      ],
+      "specialty": "工业生产",
+      "district": "工业区",
+      "description": "第二产业占全市 GDP 的 41.9%，第三产业占 54.8%。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "prov-2024",
+      "title": "江苏统计年鉴 2025 · 附录 1-1 人口及地区生产总值",
+      "url": "https://tj.jiangsu.gov.cn/2025/nj21/nj2101.htm"
+    },
+    {
+      "id": "cities-2024",
+      "title": "泉州统计年鉴 2025 · 附录 2-3 全国部分重点城市主要统计指标",
+      "url": "https://tjj.quanzhou.gov.cn/tsys/UpLoadFiles/43sjfb/129ndsj/qztjnj2025/cn/html/1603_Sheet1.html"
+    },
+    {
+      "id": "naturalearth-cities",
+      "title": "Natural Earth · 1:50m Populated Places (public domain)",
+      "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_populated_places_simple.geojson"
+    },
+    {
+      "id": "wuhan-optics",
+      "title": "工信部 · 2024 年国家高新区发展情况发布会",
+      "url": "https://wap.miit.gov.cn/xwfb/xwfbh/bxwfbh/art/2025/art_e21075311f01405087b092d4b186e437.html"
+    },
+    {
+      "id": "hangzhou-digital",
+      "title": "杭州网 · 2024 年杭州数字经济核心产业",
+      "url": "https://ori.hangzhou.com.cn/ornews/content/2025-03/21/content_8950463.htm"
+    },
+    {
+      "id": "beijing-software",
+      "title": "北京市政府 · 2024 年北京经济运行情况",
+      "url": "https://www.beijing.gov.cn/shipin/newzhuanti/24746.html"
+    },
+    {
+      "id": "changsha-machines",
+      "title": "湖南省工信厅 · 长沙工程机械产业",
+      "url": "https://gxt.hunan.gov.cn/xxgk_71033/gzdt/dfgz/202410/t20241031_33489195.html"
+    },
+    {
+      "id": "sjz-medicine",
+      "title": "石家庄市发改委 · 生物医药产业情况",
+      "url": "https://fgw.sjz.gov.cn/columns/6fcd8389-b4f6-4076-b8f9-809390f05852/202508/08/1f550e80-6c4a-44e0-92f6-5cbac7c136e0.html"
+    },
+    {
+      "id": "gy-software",
+      "title": "人民日报 · 贵阳贵安数字经济",
+      "url": "https://gz.people.com.cn/n2/2025/0829/c194831-41336098.html"
+    },
+    {
+      "id": "harbin-residents",
+      "title": "黑龙江机关党建网 · 哈尔滨概况（2025 年人口与上年差额）",
+      "url": "https://www.ljjgdj.gov.cn/system/202607/131221.html"
+    },
+    {
+      "id": "haikou-residents",
+      "title": "中国信息报 · 海口统计（国家统计局刊载）",
+      "url": "https://www.stats.gov.cn/zs/tjwh/tjkw/tjqk/zgxxb/202512/P020251210322190135851.pdf"
+    },
+    {
+      "id": "nanchang-residents",
+      "title": "南昌市统计局 · 2024 年人口主要数据",
+      "url": "https://www.nc.gov.cn/ncszf/sjfb/202502/4e66745eb31e4ca4bd6bbddc560c9567.shtml"
+    },
+    {
+      "id": "nanchang-economy",
+      "title": "南昌市统计局 · 2024 年经济运行情况",
+      "url": "https://www.nc.gov.cn/ncszf/sjfb/202501/07af535d648c42ea95b322c191e6c175.shtml"
+    },
+    {
+      "id": "cq-cars",
+      "title": "重庆市政府 · 新能源汽车产量",
+      "url": "https://www.cq.gov.cn/zt/yhyshj/zxdt/202503/t20250321_14428876.html"
+    }
+  ]
+}
