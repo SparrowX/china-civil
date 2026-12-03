@@ -1,0 +1,620 @@
+dep_id,site_name,longitude,latitude,commodity,dev_stat,source_state
+10003697,Huya and Siwangpu,104.5141,32.2076,Manganese; Iron,Producer,Sichuan [Szechwan]
+10003698,Unknown,111.7009,28.7087,Manganese,Occurrence,Hunan
+10003699,Baimazai,113.4022,25.1034,Manganese,Occurrence,Guangdong [Kwangtung]
+10003700,Baokeng,116.2305,23.3066,Manganese,Occurrence,Guangdong [Kwangtung]
+10003701,Caihe,127.2,43.8996,Manganese,Occurrence,Jilin [Kirin]
+10003702,Changjiashan,113.5094,37.8,Manganese,Occurrence,Shanxi [Shansi]
+10003703,Damao,109.3026,18.6114,Manganese; Phosphorus-Phosphates,Producer,Liaoning
+10003704,Dashui,93.0083,41.9342,Manganese,Occurrence,Xinjiang* [Sinkiang]
+10003705,Datangpo,108.4996,28.1734,Manganese,Producer,Guizhou [Kweichow]
+10003706,Datango,108.4996,28.1734,Manganese,Producer,Guizhou [Kweichow]
+10003707,Diaoshigou,96.3999,41.7981,"Manganese; Lead, Iron",Producer,Gansu [Kansu]
+10003708,Dongping,106.608,23.2077,Manganese; Iron,Producer,Guangxi* [Kwangsi]
+10003709,Dongjiagan,108.8009,41.7981,Manganese,Occurrence,Nei Mongol* (Inner Mongolia)
+10003710,Dongxiangqiao,111.8134,26.1075,Manganese,Occurrence,Hunan
+10003711,Dounan,104.7122,23.7104,Manganese,Producer,Yunnan
+10003712,Dounan,104.1664,23.9993,Manganese,Occurrence,Yunnan
+10003713,Duye,109.5584,27.9354,Manganese,Occurrence,Hunan
+10003714,Gaofeng,115.1022,29.8072,Manganese,Occurrence,Hubei [Hupeh]
+10003715,Gaoyan,108.0248,31.8404,Manganese,Producer,Sichuan [Szechwan]
+10003716,Gechun,109.7079,26.5769,Manganese,Occurrence,Hunan
+10003717,Gucheng,112.4078,30.9016,Manganese,Producer,Hubei [Hupeh]
+10003718,Nanpengshan,112.7278,22.8022,Manganese,Past Producer,Guangdong [Kwangtung]
+10003719,Heixiakou,97.7082,39.7038,Manganese,Producer,Gansu [Kansu]
+10003720,Honghao,108.4037,40.4065,Manganese,Occurrence,Nei Mongol* (Inner Mongolia)
+10003721,Hongshidong,114.5077,32.2098,Manganese,Occurrence,Hunan
+10003722,Houmenshan,118.5118,26.3047,Manganese,Occurrence,Fujian [Fukien]
+10003723,Huating,117.1118,28.9739,Manganese,Occurrence,Jiangxi [Kiangsi]
+10003724,Jianai,117.5021,25.5131,Manganese,Occurrence,Fujian [Fukien]
+10003725,Jiaodingshan,102.9692,29.5072,Manganese; Cobalt,Past Producer,Sichuan [Szechwan]
+10003726,Jiaoling,116.2327,24.6659,Manganese; Iron,Producer,Guangdong [Kwangtung]
+10003727,Jinjishan,114.1077,29.9211,Manganese,Occurrence,Hubei [Hupeh]
+10003728,Kalangguer,82.5976,40.8051,Manganese,Occurrence,Xinjiang* [Sinkiang]
+10003729,Lannitian,109.9481,28.6114,Manganese,Occurrence,Hunan
+10003730,Laoguantai,124.1073,42.4988,Manganese,Occurrence,Liaoning
+10003731,Laowu,104.128,23.3132,Manganese,Occurrence,Yunnan
+10003732,Lianzhou,111.5092,22.8077,"Manganese; Silver, Gold, Iron",Producer,Guangdong [Kwangtung]
+10003733,Lijiaying,106.5857,33.0069,Manganese,Occurrence,Shanxi [Shansi]
+10003734,Longtiangou,114.2077,38.4983,Manganese,Occurrence,Hebei [Hopeh]
+10003735,Longtou,109.5051,25.4117,Manganese,Producer,Guangxi* [Kwangsi]
+10003736,Longtou Manganese Deposit,108.4996,24.4993,Manganese,Occurrence,Guangxi* [Kwangsi]
+10003737,Manaoshan,113.105,25.1145,"Manganese, Iron; Lead",Producer,Hunan
+10003738,Mazongshan,96.4054,41.8037,Manganese,Producer,Gansu [Kansu]
+10003739,Minle,109.7051,28.6017,Manganese,Producer,Hunan
+10003740,Mogui Manganese Deposit,109.9996,23.4993,Manganese,Occurrence,Guangxi* [Kwangsi]
+10003741,Mojiaxi,109.6968,27.4643,Manganese,Producer,Hunan
+10003742,Motuosala,85.2003,42.1203,Manganese; Iron,Producer,Xinjiang* [Sinkiang]
+10003743,Pingle,100.4081,23.8076,Manganese,Occurrence,Guangxi* [Kwangsi]
+10003744,Pingwu-Qingcuan,105.2141,32.3409,Manganese,Occurrence,Sichuan [Szechwan]
+10003745,Qibaoshan,113.5105,28.1657,"Copper, Sulfur; Manganese, Iron, Zinc",Past Producer,Hunan
+10003746,Qingshuitang,111.512,27.4907,Manganese,Occurrence,Hunan
+10003747,Qujiashan,107.8112,32.7,Manganese,Occurrence,Shanxi [Shansi]
+10003748,Rongxi,109.0829,28.3323,Manganese,Producer,Sichuan [Szechwan]
+10003749,Rongxi,108.969,28.4295,Manganese,Producer,Sichuan [Szechwan]
+10003750,Shizhaozi,103.7024,36.8137,Manganese,Occurrence,Gansu [Kansu]
+10003751,Songtao,108.9359,27.8054,Manganese,Occurrence,Guizhou [Kweichow]
+10003752,Taipinggou,119.6005,41.201,Manganese,Occurrence,Liaoning
+10003753,Tangdian,103.4219,23.3691,Manganese,Producer,Yunnan
+10003754,Tanjiaqiao,114.9591,36.111,Manganese,Occurrence,Hubei [Hupeh]
+10003755,Taojiang Manganese Deposit,112.0328,29.3156,Manganese,Occurrence,Hunan
+10003756,Tangganshan,112.3189,28.5128,Manganese,Producer,Hunan
+10003757,Tiantaishan,107.0051,33.5,Manganese; Phosphorus-Phosphates,Producer,Shanxi [Shansi]
+10003758,Tunliu,112.9244,36.5984,Manganese,Occurrence,Shanxi [Shansi]
+10003759,Watangzi Manganese Deposit,120.0324,45.0814,"Manganese, Iron",Occurrence,Liaoning
+10003760,Wolonggu,98.2151,38.5066,Manganese,Occurrence,Qinghai [Tsinghai]
+10003761,Wuyeshan,118.3938,24.9743,Manganese,Occurrence,Fujian [Fukien]
+10003762,Xialei,106.833,22.9994,"Manganese, Iron",Occurrence,Guangxi* [Kwangsi]
+10003763,Xiangtan,112.8022,27.8046,Manganese,Producer,Hunan
+10003764,Xiaodai,112.7145,24.5104,Manganese,Producer,Guangdong [Kwangtung]
+10003765,Xiaokouhuaying,116.1124,39.5342,"Manganese; Zinc, Lead, Silver",Producer,Hebei [Hopeh]
+10003766,Xilimiao,112.2077,41.6982,Manganese,Occurrence,Nei Mongol* (Inner Mongolia)
+10003767,Xima,110.1454,27.3324,Manganese,Occurrence,Hunan
+10003768,Xinluhe,109.9162,27.5782,Manganese,Occurrence,Hunan
+10003769,Xinrong,111.5092,22.8077,"Manganese, Iron",Occurrence,Guangdong [Kwangtung]
+10003770,Xitieshan,95.8138,36.8067,"Zinc, Iron, Manganese, Lead",Occurrence,Qinghai [Tsinghai]
+10003771,Xujiayao,115.3076,40.4427,Manganese,Occurrence,Hubei [Hupeh]
+10003772,Yanqian,116.1049,25.1464,Manganese,Producer,Fujian [Fukien]
+10003773,Yanzijiao,103.4219,23.3691,Manganese,Occurrence,Yunnan
+10003774,Yushishan,95.7666,40.5315,Manganese,Past Producer,Gansu [Kansu]
+10003775,Zhaoshu,81.4032,42.5036,Manganese,Occurrence,Xinjiang* [Sinkiang]
+10003776,Zhongpuxiawan,102.9808,37.5067,Manganese,Occurrence,Gansu [Kansu]
+10003777,Zhuziban,117.3077,24.6118,Manganese,Occurrence,
+10003778,Zongfujie,117.1118,28.9739,Manganese; Iron,Producer,Jiangxi [Kiangsi]
+10003779,Zunyi,106.9746,27.7073,Manganese,Producer,Guizhou [Kweichow]
+10008258,Luanping Area,117.4992,41.4982,"Titanium, Metal, Vanadium",Producer,
+10021650,Bai Sha Po Mine,103.1497,23.2493,"Tungsten, Tin, Copper",Producer,Yunnan
+10021651,Dajishan Mine,114.3828,24.5826,"Tungsten, Bismuth, Molybdenum, Tantalum, Niobium (Columbium), Beryllium",Producer,Jiangxi [Kiangsi]
+10021653,Pangushan Mine,115.4161,25.5159,"Tungsten, Bismuth",Producer,Jiangxi [Kiangsi]
+10021654,Shizhuyuan,113.1661,25.7158,"Tungsten, Molybdenum, Bismuth, Tin",Producer,Hunan
+10021655,Xiangdong Mine,113.6994,27.699,Tungsten,Producer,Jiangxi [Kiangsi]
+10021656,Yangchuling Mine,116.2493,29.5656,"Tungsten, Molybdenum",Producer,Jiangxi [Kiangsi]
+10023269,Wudaogou,124.7323,40.715,Boron-Borates,Producer,Liaoning
+10023270,Jintan Rock Salt,119.5659,31.7488,Halite,Prospect,Jiangsu [Kiangsu]
+10023271,Maoming Kaolin,110.8662,21.9161,Kaolin,Prospect,Guangdong [Kwangtung]
+10023272,Hepu Kaolin,109.1829,21.6495,Kaolin,Prospect,Guangxi* [Kwangsi]
+10023274,Hebuksaier Bentonite,85.7169,46.7812,Bentonite,Prospect,Xinjiang* [Sinkiang]
+10023377,Fugu Kaolin,111.0494,39.0316,Kaolin,Occurrence,Shaanxi [Shensi]
+10023395,Shimien,102.4664,29.3322,Asbestos,Producer,Sichuan [Szechwan]
+10023523,Shawei,112.9995,21.5162,Kaolin,Producer,Guangdong [Kwangtung]
+10023524,Xingsheng Bentonite,111.0661,38.515,Bentonite,Producer,Shanxi [Shansi]
+10023640,Dabusun Lake,95.2499,36.915,"Bromine, Halite, Gypsum-Anhydrite; Potassium",Occurrence,Qinghai [Tsinghai]
+10023838,Xishui Sillimanite Deposit,115.166,30.4155,Kyanite,Past Producer,Hubei [Hupeh]
+10023896,Shijianfang Wollastonite,123.399,42.4982,Wollastonite,Past Producer,Liaoning
+10024405,Heling,129.5488,46.3148,Graphite,Producer,Heilongjiang [Heilungkiang]
+10024406,Liu-Mao,131.0654,45.2982,Graphite,Producer,Heilongjiang [Heilungkiang]
+10024407,Jixi,130.9988,45.2815,Graphite,Prospect,Heilongjiang [Heilungkiang]
+10024408,Panshi,125.9656,42.9315,Graphite,Producer,Jilin [Kirin]
+10024413,Haikou,110.4162,20.083,Graphite,Producer,Hainan
+10024504,Jinchuan Mine,99.9998,38.9983,"Nickel, Copper, Cobalt",Producer,Gansu [Kansu]
+10024717,Kaiyang,106.9496,27.049,Phosphorus-Phosphates,Producer,Guizhou [Kweichow]
+10024718,Emei,103.5164,29.5988,Phosphorus-Phosphates,Producer,Sichuan [Szechwan]
+10024722,Fanshan,115.9659,39.6983,Phosphorus-Phosphates,Prospect,Hebei [Hopeh]
+10024723,Chinho,103.333,29.1655,Phosphorus-Phosphates,Producer,Sichuan [Szechwan]
+10024724,Chayuanpo,113.6328,28.149,Phosphorus-Phosphates,Producer,Hunan
+10024725,Nantung,120.8825,32.0321,Phosphorus-Phosphates,Producer,Jiangsu [Kiangsu]
+10024726,Kunyang,102.5497,24.7492,Phosphorus-Phosphates,Producer,Yunnan
+10024779,Xingluokeng,116.7827,26.1492,Tungsten,Occurrence,Fujian [Fukien]
+10024786,Huangsha,115.3994,25.9992,Tungsten,Occurrence,Jiangxi [Kiangsi]
+10024787,Shangping,115.3327,25.6325,Tungsten,Occurrence,Jiangxi [Kiangsi]
+10024788,Wengyuan,114.1161,24.2993,Tungsten,Occurrence,Guangdong [Kwangtung]
+10024789,Xialong,115.1827,26.6491,Tungsten,Occurrence,Jiangxi [Kiangsi]
+10024790,Yaogangxian,113.2994,25.6492,Tungsten,Occurrence,Hunan
+10024791,Yochang District,113.3661,25.1159,Tungsten,Occurrence,Guangdong [Kwangtung]
+10024798,Lianhuashan,116.7327,23.7327,Tungsten,Occurrence,Guangdong [Kwangtung]
+10024809,Yangjiatan,111.7328,27.4657,Tungsten,Occurrence,Hunan
+10024866,Heishan Deposit,122.0657,41.6816,"Iron, Titanium, Metal, Vanadium",Producer,Hebei [Hopeh]
+10024868,Langping Da Miao Deposit,116.1124,39.5342,"Iron, Titanium, Metal, Vanadium",Producer,Hebei [Hopeh]
+10024870,Panzhihau Deposit,101.8331,26.5491,"Titanium, Metal, Vanadium, Cobalt",Producer,Sichuan [Szechwan]
+10024931,Panzhihua,101.9664,27.299,Vanadium,Producer,Sichuan [Szechwan]
+10024959,Chengde,118.1825,40.7649,Vanadium,Past Producer,Hebei [Hopeh]
+10038671,Shiaw Sung Shan,105.9996,36.9984,Chromium; Gold,Occurrence,
+10038673,Tien - Chuan,102.833,30.0655,Gold,Occurrence,
+10039047,Unnamed,103.8339,36.5614,"Iridium, Palladium, Platinum, Nickel, Copper",Past Producer,
+10039048,Cu - Ni Sulfide Deposit W,103.8339,36.5614,"Palladium, Platinum, Nickel, Gold, Copper; Bismuth, Tellurium, Antimony",Past Producer,
+10039049,Cu - Ni Sulfide Deposit Y,103.8339,36.5614,"Copper, Nickel; Bismuth, Antimony, Tellurium, Palladium",Past Producer,
+10039050,Cu - Ni Sulfide Deposit X,103.8339,36.5614,"Palladium, Copper, Gold, Nickel",Past Producer,
+10039352,Szechwan,103.9997,30.9988,"Copper, Nickel",Past Producer,
+10039375,Yenshan,103.8339,36.5614,PGE,Occurrence,
+10055339,Zuanmiaogou,124.799,40.7483,Boron-Borates,Producer,Liaoning
+10055340,Ougquangou,124.0157,40.465,Boron-Borates,Producer,Liaoning
+10055341,Yeshan,118.4993,32.9987,Boron-Borates,Occurrence,Jiangsu [Kiangsu]
+10055342,Qiliping,112.4161,26.4158,Boron-Borates,Past Producer,Hunan
+10055343,Yiliping,93,38.7482,Boron-Borates,Occurrence,Qinghai [Tsinghai]
+10055344,West Taijinaier Lake,93.4167,38.4983,Boron-Borates,Occurrence,Qinghai [Tsinghai]
+10055345,Bielietan,94.0833,38.1649,Boron-Borates,Occurrence,Qinghai [Tsinghai]
+10055346,Da Chaidan Lake,94.9999,37.8316,"Boron-Borates, Magnesite, Potassium, Gypsum-Anhydrite; Halite, Lithium, Iodine, Bromine",Producer,Qinghai [Tsinghai]
+10055347,Xiao Chaidan Lake,95.1666,37.4983,"Boron-Borates, Magnesite, Sodium",Producer,Qinghai [Tsinghai]
+10055349,Bangyu Salt Lake,87.7502,33.4986,Boron-Borates,Occurrence,Xizang* (Tibet)
+10055350,Dujiali Lake,88.7501,30.9154,Boron-Borates,Producer,Xizang* (Tibet)
+10055351,Bange Lake,89.4168,31.832,"Sodium, Boron-Borates",Occurrence,Xizang* (Tibet)
+10055352,Yin Lake,88.2501,28.2489,Boron-Borates,Occurrence,Xizang* (Tibet)
+10055381,Zhacang Caka,82.2503,32.4153,"Boron-Borates, Gypsum-Anhydrite, Magnesite, Halite, Potassium",Producer,Xizang* (Tibet)
+10055384,Geerkunsha,80.2504,32.082,"Boron-Borates, Gypsum-Anhydrite, Halite",Occurrence,Xizang* (Tibet)
+10064805,Cocoktau Mine,87.2835,48.1812,Gemstone,Past Producer,Xinjiang* [Sinkiang]
+10064806,Qibeiling Mine,87.3669,48.1312,Gemstone,Producer,Xinjiang* [Sinkiang]
+10069687,Needle Hill,114.1494,22.3828,Tungsten,Past Producer,Hong Kong Special Administrative Region
+10069688,Ma On Shan,114.2494,22.4161,Iron,Past Producer,Hong Kong Special Administrative Region
+10084944,Yata Deposit,105.6497,24.9325,Gold,Occurrence,Guizhou [Kweichow]
+10084945,Getang Deposit,105.2663,25.2492,Gold,Occurrence,Guizhou [Kweichow]
+10084946,Sanchahe Deposit,105.6163,25.5158,Gold,Occurrence,Guizhou [Kweichow]
+10084947,Ceyang Deposit,105.7497,24.9825,Gold,Occurrence,Guizhou [Kweichow]
+10084948,Banqi Deposit,105.6497,24.7992,Gold,Occurrence,Guizhou [Kweichow]
+10085024,Tangganshan Mine,111.6662,27.8323,Manganese,Past Producer,Hunan
+10085025,Taojiang Mine,112.0828,28.499,Manganese,Past Producer,Hunan
+10085044,Bayan Obo Mine,109.9994,41.6315,Iron; REE,Producer,Nei Mongol* (Inner Mongolia)
+10093354,Bauxite - China,107.9996,27.499,Aluminum,Occurrence,
+10096912,Damingshan,108.4163,23.5827,"Tungsten, Molybdenum",Prospect,Guangxi* [Kwangsi]
+10097583,Houjiangqiao,111.5939,25.4117,"Iron, Manganese; Cadmium, Zinc",Past Producer,Hunan
+10098404,Unnamed,103.8339,36.5614,"Palladium, Platinum, Osmium, Iridium, Copper, Chromium; Rhodium, Nickel",Past Producer,
+10100550,Wujiaao Mine,112.1661,28.4156,Sulfur,Past Producer,Hunan
+10100773,Gaotaigou,126.1656,41.1316,Boron-Borates,Producer,Jilin [Kirin]
+10100774,Houxianyu,122.5157,40.6483,Boron-Borates,Producer,Liaoning
+10100775,Zhabuye Salt Lake,84.0003,31.9987,"Boron-Borates, Sodium, Potassium",Producer,Xizang* (Tibet)
+10106586,Baixian,103.0081,23.614,Manganese,Producer,Yunnan
+10106587,Dongshuichang,117.4145,40.0872,Manganese; Boron-Borates,Producer,Hebei [Hopeh]
+10106588,Jiangkou,110.6578,27.0852,Manganese,Producer,Hunan
+10106589,Miaoqian,111.5967,25.5103,Manganese,Producer,Fujian [Fukien]
+10106590,Nuanmutiaozi,126.6947,42.9788,Manganese,Producer,Jilin [Kirin]
+10106591,Tuanshangou,114.3494,30.9071,Manganese,Producer,Hubei [Hupeh]
+10106592,Yanshuihe,101.4998,26.8824,Manganese,Producer,Sichuan [Szechwan]
+10106699,Gueimeishan Mine,114.9161,24.6826,Tungsten,Producer,Jiangxi [Kiangsi]
+10106887,Sungari River Up Stream,132.4986,47.6981,Gold; Platinum,Producer,
+10111284,Wafangzi Deposit,120.8158,41.8315,"Manganese, Iron",Producer,Liaoning
+10117993,Luoning County Gold Operations,111.5994,34.3985,Gold,Producer,Henan [Honan]
+10118016,Zhangyaoyuan Bauxite Mine,112.1661,34.7485,Aluminum,Producer,Henan [Honan]
+10118055,Wujiaao Pyrite Mine,112.1662,28.4157,Sulfur,Producer,Hunan
+10118164,Aohan County Gold Operations,119.8991,42.2982,Gold,Producer,Nei Mongol* (Inner Mongolia)
+10118232,Zhusha Copper Deposit,117.7593,29.1075,Copper,Unknown,Jiangxi [Kiangsi]
+10133723,Lirkuduk Copper Deposit,88.8502,46.6518,"Molybdenum, Copper",Unknown,Xinjiang* [Sinkiang]
+10133740,Dalian Phosphate Plant,121.5991,38.9151,Phosphorus-Phosphates,Producer,Liaoning
+10133761,Dagushan Iron Deposit,122.949,41.115,Iron,Producer,Liaoning
+10133775,Guimeishan Tungsten Mine,114.9161,24.4993,"Tungsten, Tin",Producer,Jiangxi [Kiangsi]
+10133797,Nantung Phosphate Mine,120.8825,32.032,Phosphorus-Phosphates,Producer,Jiangsu [Kiangsu]
+10133811,"Da Gai Tang Mines, Hua De Mill F",113.9826,41.8315,Fluorine-Fluorite,Producer,Nei Mongol* (Inner Mongolia)
+10133814,Anchi Iron Deposit,118.4993,25.4992,Iron,Producer,Fujian [Fukien]
+10133816,Mouding Copper Mine,101.5331,25.3159,Copper,Producer,Yunnan
+10133823,Saltohai Chromite Mine,83.617,45.9479,Chromium,Producer,Xinjiang* [Sinkiang]
+10133869,Yangjiazhangzi Molybdenum Mine,121.7158,39.0816,Molybdenum,Producer,Liaoning
+10133870,Jiayinhe Gold Mine,130.7987,48.1981,Gold,Producer,Heilongjiang [Heilungkiang]
+10133912,Sungyang Iron Deposit,119.4993,28.499,Iron,Producer,Zhejiang [Chekiang]
+10133916,Ke E Bauxite Mine,111.8327,37.1651,Aluminum,Producer,Shanxi [Shansi]
+10133925,Bayan Pb/Zn Deposit,108.9995,42.0981,"Lead, Zinc",Prospect,Nei Mongol* (Inner Mongolia)
+10133935,Tientu Iron Mine,109.4996,18.4998,Iron,Producer,Hainan
+10133976,Chenjiamiao Copper Deposit,106.1482,34.9985,"Copper, Iron",Unknown,Gansu [Kansu]
+10133995,Dongping Gold Mine,115.391,40.9113,Gold,Producer,Hebei [Hopeh]
+10134008,Baiyinchang Copper Deposit,104.2716,36.6912,Copper,Unknown,Gansu [Kansu]
+10134010,Beipiao City Gold Operations,120.6991,41.7982,Gold,Producer,Liaoning
+10134028,Keeryin Lithium Mine,101.9469,31.737,Lithium,Prospect,Sichuan [Szechwan]
+10134030,Xiaoxinancha Gold Mine,131.0738,43.2163,Gold,Producer,Jilin [Kirin]
+10134062,Zhangjiakou Gold Mine,115.2493,40.7557,Gold,Producer,Hebei [Hopeh]
+10134078,Huangmeishan Iron Mine,118.4993,30.4988,Iron,Producer,Anhui [Anhwei]
+10134102,Karatungke Copper Deposit,89.7223,46.6518,"Copper, Nickel",Unknown,Xinjiang* [Sinkiang]
+10134127,Fushan Iron Mine,114.3993,36.5984,Iron,Past Producer,Hebei [Hopeh]
+10134151,Chengmenshan Copper Mine,115.8161,29.5989,Copper,Producer,Jiangxi [Kiangsi]
+10134176,Sai-Lao Titanium Mine,110.5995,19.2497,"Zirconium, Titanium",Producer,Hainan
+10134178,Dajishan Polymetallic Mine,114.3827,24.5826,"Beryllium, Bismuth, Molybdenum, Tantalum, Tungsten",Producer,Jiangxi [Kiangsi]
+10134206,Chapuzi Gold Deposit,101.8331,28.3097,Gold,Prospect,Sichuan [Szechwan]
+10134216,Chaling Iron Mine,113.4994,26.4991,Iron,Producer,Hunan
+10134243,Tuanchi Iron Mine,122.9991,41.0983,Iron,Producer,Liaoning
+10134245,Tanyaokou Copper Deposit,106.8873,40.9671,"Copper, Lead, Zinc",Unknown,Nei Mongol* (Inner Mongolia)
+10134273,Yinchuan Phosphate Plant,106.2663,38.465,Phosphorus-Phosphates,Producer,Ningxia* (Ningxia)
+10134324,Hongqilian Copper Deposit,126.4989,42.9649,Copper,Unknown,Jilin [Kirin]
+10134337,Dangping Tungsten Mine,114.2994,25.4825,Tungsten,Producer,Jiangxi [Kiangsi]
+10134355,Nanfen Iron Deposit,123.749,41.3316,Iron,Producer,Liaoning
+10134363,Hsiakuang Iron Mine,104.4997,26.4991,Iron,Producer,Guizhou [Kweichow]
+10134378,Tangdan Copper Deposit,103.0339,26.2394,Copper,Unknown,Yunnan
+10134396,Hsikuangshan Iron Mine,111.4995,27.499,Iron,Producer,Hunan
+10134399,Huaan Iron Deposit,117.4993,25.4992,Iron,Producer,Fujian [Fukien]
+10134409,Dayukou Phosphate Mine,112.2994,31.432,Phosphorus-Phosphates,Producer,Hubei [Hupeh]
+10134434,Wulushan Iron Deposit,117.4993,25.4992,Iron,Producer,Fujian [Fukien]
+10134435,Hohot Graphite Deposit,111.6161,40.8149,Graphite,Producer,Nei Mongol* (Inner Mongolia)
+10135391,Tongren Mercury Mine,109.1329,27.6823,Mercury,Producer,Guizhou [Kweichow]
+10142288,Zhuangshanzi Gold Mine,119.8324,42.1649,Gold,Producer,Nei Mongol* (Inner Mongolia)
+10142391,Wulong Gold Mine,124.249,40.2364,Gold,Producer,Liaoning
+10158583,Zhuosijia Lithium Mine,101.0787,30.3849,Lithium,Prospect,Sichuan [Szechwan]
+10158584,Yushui Copper Deposit,116.1411,24.5032,"Copper, Lead",Unknown,Guangdong [Kwangtung]
+10158615,Hsiaokushan Iron Mine,118.4993,30.4988,Iron,Producer,Anhui [Anhwei]
+10158617,Wulugetushan Copper Deposit,117.3827,49.3873,Copper,Unknown,Nei Mongol* (Inner Mongolia)
+10158628,Xixi Phosphate Mine,110.1828,28.4989,Phosphorus-Phosphates,Producer,Hunan
+10158662,Emei Phosphate Mine,103.4997,29.5988,Phosphorus-Phosphates,Producer,Sichuan [Szechwan]
+10158671,Huanren Copper Mine,125.3323,41.2483,Copper,Producer,Liaoning
+10158717,Balong Phosphate Deposit,107.0996,23.1327,Phosphorus-Phosphates,Unknown,Guangxi* [Kwangsi]
+10158732,Tongyugou Copper Deposit,99.7167,35.392,Copper,Unknown,Qinghai [Tsinghai]
+10158738,Beiyin Nuo Pb/Zn Mine,118.8825,42.2815,"Zinc, Lead",Prospect,Nei Mongol* (Inner Mongolia)
+10158783,Dafoyen Bauxite Mine,107.0829,29.1656,Aluminum,Producer,Sichuan [Szechwan]
+10158794,Chaoyang Phosphate Deposit,117.966,28.449,Phosphorus-Phosphates,Unknown,Jiangxi [Kiangsi]
+10158795,Yunnan Tin Mine and Complex Gejiu,103.0997,23.166,"Tin, Lead, Copper",Producer,Yunnan
+10158854,Lingbao Gold Mine,110.6995,34.5652,Gold,Producer,Henan [Honan]
+10158859,Suiuan Iron Deposit,117.4993,25.4992,Iron,Producer,Fujian [Fukien]
+10158874,Kuangshancun Iron Mine,114.3993,36.5984,Iron,Producer,Hebei [Hopeh]
+10158898,Hungtoushan Copper Mine,124.499,42.0815,Copper,Producer,Liaoning
+10158949,Gongchangling Iron Deposit,122.949,41.115,Iron,Producer,Liaoning
+10158960,Kungshanchi Iron Mine,118.4993,25.4992,Iron,Producer,Fujian [Fukien]
+10158988,Honggou Copper Deposit,101.0394,37.4,Copper,Unknown,Qinghai [Tsinghai]
+10159002,Hsupu Antimony Deposit,110.4995,27.499,Antimony,Unknown,Hunan
+10159010,Lungyu Iron Deposit,119.4993,28.499,Iron,Producer,Zhejiang [Chekiang]
+10159021,Jingping Phosphate Mine,118.7825,34.4319,Phosphorus-Phosphates,Producer,Jiangsu [Kiangsu]
+10159031,Muping County Gold Operations,121.5991,37.2984,Gold,Producer,Shandong [Shantung]
+10159040,Xiangdong Tungsten Mine,113.4994,26.7491,"Copper, Tin, Tungsten",Producer,Guangdong [Kwangtung]
+10159057,Fengsandong Copper Deposit,115.4625,29.8439,Copper,Unknown,Hubei [Hupeh]
+10159063,Yangjiazhangzi Pb/Zn Mine,120.4991,40.7983,"Zinc, Lead",Producer,Liaoning
+10159077,Yulong Copper Mine,98.2665,31.4987,"Molybdenum, Copper",Prospect,Xizang* (Tibet)
+10159097,Huadianshi Gold Mine,127.7822,42.8982,Gold,Producer,Jilin [Kirin]
+10159116,Yangchuling W/Mo Mine,116.2493,29.5656,"Tungsten, Molybdenum",Producer,Jiangxi [Kiangsi]
+10159133,Jiaodingshan Pyrolusite Mine,102.8072,29.4533,Manganese,Producer,Sichuan [Szechwan]
+10159144,Dukou Chromium Mine,101.7498,26.5491,Chromium,Producer,Sichuan [Szechwan]
+10159147,Qingliu Xingluokeng Tungsten Mine,116.7661,26.1991,"Molybdenum, Tungsten",Prospect,Fujian [Fukien]
+10159160,Piaotang Tungsten Mine,114.3327,25.5825,"Tungsten, Tin",Producer,Jiangxi [Kiangsi]
+10159222,Hainan Iron Mine,109.0163,19.1997,Iron,Producer,Hainan
+10159227,Tiantai Pb/Zn Mine,121.0492,29.1989,"Lead, Zinc",Producer,Zhejiang [Chekiang]
+10159247,Cunqian Copper Deposit,115.1477,28.3973,"Lead, Zinc, Copper",Unknown,Jiangxi [Kiangsi]
+10159251,Qingyuan County Gold Operations,124.899,42.0982,Gold,Producer,Liaoning
+10159272,Wenyu Gold Mine,110.4745,34.4241,Gold,Producer,Henan [Honan]
+10159319,Changsha Phosphate Plant,112.9661,28.199,Phosphorus-Phosphates,Producer,Hunan
+10159320,Tongbai County Gold Operations,113.3994,32.2987,Gold,Producer,Henan [Honan]
+10159642,Tongguan Gold Mine,110.2301,34.4904,Gold,Producer,Shaanxi [Shensi]
+10159646,Yongping Copper Mine,117.7493,28.299,Copper,Producer,Jiangxi [Kiangsi]
+10159789,Darhan Gold Mine,110.3994,41.6981,Gold,Producer,Nei Mongol* (Inner Mongolia)
+10166506,Chipu Pb/Zn Mine,102.8441,28.9306,"Lead, Zinc",Producer,Sichuan [Szechwan]
+10166803,Nanshan Ti/Magnetite Mine,118.3993,31.6988,Iron,Producer,Anhui [Anhwei]
+10166834,Xishimen Iron Mine,114.3993,36.5984,Iron,Producer,Hebei [Hopeh]
+10182898,Yuhuangshan Iron Deposit,118.4992,36.4985,Iron,Unknown,Shandong [Shantung]
+10182901,Anjishan Copper Deposit,119.036,32.1081,Copper,Unknown,Jiangsu [Kiangsu]
+10182905,Shandong Peninsula Graphite Dist.,120.3159,37.0317,Graphite,Producer,Shandong [Shantung]
+10182914,Goujiang Bauxite Mine,106.7496,27.449,Aluminum,Producer,Guizhou [Kweichow]
+10182915,Jiajika Lithium Mine,101.3154,30.2713,Lithium,Prospect,Sichuan [Szechwan]
+10182932,Huangmailing Phosphate Mine,114.1661,31.482,Phosphorus-Phosphates,Producer,Hubei [Hupeh]
+10182935,Daye Iron Mine and Complex,114.9494,30.0821,Iron,Producer,Hubei [Hupeh]
+10182967,Hsiangpishan Iron Mine,114.4994,30.4988,Iron,Producer,Hubei [Hupeh]
+10183018,Xiaosigou Molybdenum Mine,118.6159,40.9149,Molybdenum,Producer,Shaanxi [Shensi]
+10183046,Xin Hua Xi Antimony Mine,111.9995,27.499,Antimony,Producer,Hunan
+10183073,Mala Sumdo Copper Deposit,98.018,31.0143,Copper,Unknown,
+10183076,Lanping Pb/Zn Mine,99.2665,26.4658,"Lead, Zinc",Prospect,Yunnan
+10183104,Tongshan Copper Mine,117.7826,30.9321,Copper,Producer,Anhui [Anhwei]
+10183113,Hautan Iron Mine,102.4997,27.499,Iron,Producer,Sichuan [Szechwan]
+10183131,Funing Iron Mine,105.4997,23.4993,Iron,Producer,Yunnan
+10183145,Huogeqi Copper Deposit,106.9995,40.9982,"Indium, Zinc, Silver, Lead, Cadmium, Sulfur",Unknown,Nei Mongol* (Inner Mongolia)
+10183146,Hungshuichai Tungsten Mine,114.1827,25.4825,"Tungsten, Tin",Prospect,Jiangxi [Kiangsi]
+10183159,3anjiayuan Gold Mine,126.632,51.7147,Gold,Producer,Heilongjiang [Heilungkiang]
+10183174,Siding Pb/Zn Mine,109.4996,25.0492,"Lead, Zinc",Producer,Guangxi* [Kwangsi]
+10183195,Xitieshan Pb/Zn Mine,95.5166,37.2816,"Zinc, Lead",Prospect,Qinghai [Tsinghai]
+10183196,Yentzuiing Iron Mine,110.4995,21.4995,Iron,Producer,Guangdong [Kwangtung]
+10183201,Shouwangfen Copper,117.9325,40.9649,Copper,Unknown,Hebei [Hopeh]
+10183206,Qianxi County Gold Operations,118.2992,40.0983,Gold,Unknown,Hebei [Hopeh]
+10183208,Wengfu/Yingping Mine,107.3329,26.9991,Phosphorus-Phosphates,Producer,Guizhou [Kweichow]
+10183248,Liwu Copper Prospect,101.7498,28.5489,Copper,Prospect,Sichuan [Szechwan]
+10183288,Shuichang Iron Mine,117.2992,40.1983,Iron,Producer,Beijing** [Peking]
+10183339,Hsingjen Antimony Mine,105.4997,25.4992,Antimony,Unknown,Guizhou [Kweichow]
+10183342,Paiyunshan Iron Mine,114.4994,30.4988,Iron,Producer,Hubei [Hupeh]
+10183344,Baiyin Copper Mine,104.1997,36.5317,"Copper; Gold, Silver",Producer,Gansu [Kansu]
+10183347,Yumenkou Bauxite Mine,110.6162,35.6652,Aluminum,Producer,Shanxi [Shansi]
+10183348,Shuitonggou Phosphate Mine,102.6997,29.3489,Phosphorus-Phosphates,Producer,Sichuan [Szechwan]
+10183349,Tonghua Copper Nickel Mine,125.749,41.665,Copper,Producer,Jilin [Kirin]
+10183354,Zhanjiang Phosphate Mine,110.3495,21.1995,Phosphorus-Phosphates,Producer,Guangdong [Kwangtung]
+10183371,Zhangpu Bauxite Mine,117.5826,24.1326,Aluminum,Producer,Fujian [Fukien]
+10183397,Chiaochia Iron Mine,102.4997,26.4991,Iron,Producer,Yunnan
+10183407,Dexing Copper Mine,117.5493,28.9156,"Copper, Molybdenum; Gold, Rhenium, Silver",Producer,Jiangxi [Kiangsi]
+10183434,Jishuimen Pb/Zn Deposit,114.9994,22.9994,"Lead, Zinc",Prospect,Guangdong [Kwangtung]
+10183482,Jinchangyu Gold Mine,118.3881,40.3811,Gold,Producer,Hebei [Hopeh]
+10183487,Lanniping Copper Deposit,103.0339,26.2394,Copper,Unknown,Yunnan
+10183525,Xiaoguan Bauxite Mine,112.9661,34.7485,Aluminum,Producer,Henan [Honan]
+10183564,Waitoushan Iron Mine,123.749,41.3316,Iron,Producer,Liaoning
+10183571,I-Men Iron Mine,102.4997,24.4992,Iron,Producer,Yunnan
+10183584,Aselei Copper Deposit,86.4169,48.0479,Copper,Prospect,Xinjiang* [Sinkiang]
+10183621,Zhongango Fe/Ti/V Mine,102.9247,26.408,"Iron, Vanadium, Titanium",Prospect,Sichuan [Szechwan]
+10183645,Qidashan Iron Deposit,122.949,41.115,Iron,Producer,Liaoning
+10183859,Chongli Gold Operations,115.1993,40.8982,Gold,Producer,Hebei [Hopeh]
+10184032,Datongchang Copper Mine,102.1997,26.5216,Copper,Producer,Sichuan [Szechwan]
+10184238,Fengshanyin Iron Mine,102.1497,26.4535,Iron,Prospect,Sichuan [Szechwan]
+10184380,Chuanzhu Miao Bauxite Mine,106.8329,27.549,Aluminum,Producer,Guizhou [Kweichow]
+10184418,Longshui Gold Mine,110.9995,26.0477,Gold,Producer,Guangxi* [Kwangsi]
+10190846,"Pong Lai Mines,Fu Shan Mill F",121.1658,37.5151,Fluorine-Fluorite,Producer,Shandong [Shantung]
+10190993,Dongshanfeng Phosphate Mine,113.8494,28.299,Phosphorus-Phosphates,Producer,Hunan
+10191141,Jin He Phosphate Mine,103.333,29.1656,Phosphorus-Phosphates,Producer,Sichuan [Szechwan]
+10206633,Chaotung Iron Mine,103.4997,27.499,Iron,Producer,Yunnan
+10206635,Xun-Jiang Titanium Mine,110.8328,23.4993,"REE; Titanium, Zirconium",Producer,Guangxi* [Kwangsi]
+10206642,Yangjishan Gold Deposit,117.1493,28.9489,Gold,Prospect,Jiangxi [Kiangsi]
+10206650,Datuanshan Copper Deposit,117.8796,31.0144,Copper,Unknown,Anhui [Anhwei]
+10206664,Luojiahe Copper Deposit,111.9994,35.2329,Copper,Unknown,Shanxi [Shansi]
+10206667,Huangshaping Pb/Zn Mine,112.5995,25.5992,"Zinc, Lead",Producer,Hunan
+10206704,Bizigou Copper Deposit,111.2852,35.1549,Copper,Unknown,Shanxi [Shansi]
+10206707,Shanshuling Pb/Zn Deposit,112.0828,28.4657,"Zinc, Lead",Unknown,Hunan
+10206755,Shuikoushan Pb/Zn Mine,112.5828,26.4991,"Lead, Zinc",Producer,Hunan
+10206762,Gongpoquan Copper Deposit,97.1299,41.7423,Copper,Unknown,Gansu [Kansu]
+10206770,Jianshan Phosphate Mine,102.8997,25.0325,Phosphorus-Phosphates,Producer,Yunnan
+10206771,Heiling Graphite Deposit,129.5488,46.3148,Graphite,Producer,Heilongjiang [Heilungkiang]
+10206785,Wangxian Tin Mine,113.5827,27.7823,"Tin, Tantalum",Producer,Hunan
+10206803,Lishukou Iron Mine,123.499,41.4982,Iron,Unknown,Liaoning
+10206809,Chahe Tin Mine,102.0222,27.424,Tin,Producer,Sichuan [Szechwan]
+10206810,Loyangchia Iron Deposit,118.4993,24.4993,Iron,Producer,Fujian [Fukien]
+10206827,Taibai Gold Mine,107.1732,33.82,Gold,Producer,Shaanxi [Shensi]
+10206835,Jingbing Phosphate Mine,103.3497,28.3156,Phosphorus-Phosphates,Producer,Sichuan [Szechwan]
+10206853,Jiapigou Gold Operations,127.4867,42.871,Gold,Unknown,Jilin [Kirin]
+10206871,Chengchao Iron Mine,114.9494,30.0821,Iron,Producer,Hubei [Hupeh]
+10206878,Hongge Fe/Ti/V Mine,102.0747,26.5508,"Iron, Titanium, Vanadium",Prospect,Sichuan [Szechwan]
+10206906,Potien Iron Deposit,117.4993,25.4992,Iron,Producer,Fujian [Fukien]
+10206915,Langyashan Copper Deposit,118.3021,32.3426,Copper,Unknown,Anhui [Anhwei]
+10206935,Du'An Phosphate Deposit,106.6329,23.3326,Phosphorus-Phosphates,Unknown,Guangxi* [Kwangsi]
+10206954,Jing Bian Copper Mine,117.3993,30.8988,Copper,Producer,Anhui [Anhwei]
+10207000,Tiantang Copper Deposit,112.0487,22.633,"Copper, Lead, Zinc",Unknown,Guangdong [Kwangtung]
+10207029,Wanji Phosphate Mine,112.3494,31.7654,Phosphorus-Phosphates,Producer,Hubei [Hupeh]
+10207043,Laiwu Phosphate Mine,117.6493,36.2152,Phosphorus-Phosphates,Producer,Shandong [Shantung]
+10207046,Haian Phosphate Plant,120.4325,32.5487,Phosphorus-Phosphates,Producer,Jiangsu [Kiangsu]
+10207050,Tahsiang Iron Deposit,120.4992,30.4988,Iron,Producer,Zhejiang [Chekiang]
+10207065,Shaoyang Chromium Mine,111.1995,26.9991,Chromium,Occurrence,Hunan
+10207099,Penglai Bauxite Mine,110.5328,19.583,Aluminum,Producer,Hainan
+10207104,Xiangxi Gold Mine,110.8995,28.5322,Gold,Producer,Hunan
+10207116,Lungan Antimony Deposit,107.4996,23.4993,Antimony,Unknown,Guangxi* [Kwangsi]
+10207162,Koktokay Lithium Mine,89.6168,47.2479,"Beryllium, Cesium, Lithium, Rubidium, Tantalum",Producer,Xinjiang* [Sinkiang]
+10207163,Linghsiang Iron Mine,114.4994,30.4988,Iron,Producer,Henan [Honan]
+10207167,Xuejiping Copper Deposit,99.857,27.9834,Copper,Unknown,Yunnan
+10207211,Nanjing Pb/Zn Mine,118.6993,31.9987,"Lead, Zinc",Producer,Jiangsu [Kiangsu]
+10207251,Xiangtan Chromium Mine,112.8994,27.849,Chromium,Prospect,Hunan
+10207265,Hongshan Copper Deposit,99.9998,28.0997,Copper,Unknown,Yunnan
+10207273,Suichang Iron Deposit,114.4994,28.499,Iron,Producer,Zhejiang [Chekiang]
+10207280,Kuancheng County Gold Operations,118.3992,40.3983,Gold,Producer,Hebei [Hopeh]
+10207282,Fanshan Phosphate Mine,115.216,40.3649,Phosphorus-Phosphates,Producer,Hebei [Hopeh]
+10207289,Yehchiping Iron Mine,114.4994,30.4988,Iron,Producer,Hubei [Hupeh]
+10207318,Tieshan Copper Deposit,114.9994,30.0769,"Copper, Iron",Unknown,Hebei [Hopeh]
+10207343,Xiaolong Tungsten Mine,115.3327,26.6824,Tungsten,Producer,Jiangxi [Kiangsi]
+10208335,Yitiaoshan Copper Mine,104.0664,37.1817,Copper,Producer,Gansu [Kansu]
+10208408,Tiayuan Phosphate Plant,112.5327,37.8483,Phosphorus-Phosphates,Producer,Shanxi [Shansi]
+10215079,Sanjiachang Copper Deposit,101.9492,24.6175,Copper,Unknown,Yunnan
+10215270,Tehua Iron Deposit,118.4993,25.4992,Iron,Producer,Fujian [Fukien]
+10215397,Langlike Copper Deposit,102.0461,37.4786,Copper,Unknown,Qinghai [Tsinghai]
+10215489,Chiuchian Iron Mine,115.9994,29.4989,Iron,Producer,Jiangxi [Kiangsi]
+10230754,Jinning Phosphate Mine,102.5164,24.7492,Phosphorus-Phosphates,Producer,Yunnan
+10230765,Fenghuangshan Copper Mine,117.7826,30.9321,Copper,Producer,Anhui [Anhwei]
+10230799,Liuyang Phosphate Mine,113.8494,28.299,Phosphorus-Phosphates,Producer,Hunan
+10230813,Yuanqu Bauxite Mine,111.6494,35.3152,Aluminum,Producer,Shanxi [Shansi]
+10230831,Bailing Copper Deposit,127.1583,45.4598,"Copper, Zinc",Unknown,Heilongjiang [Heilungkiang]
+10230852,Haiyang Antimony Mine,110.7995,25.2992,Antimony,Producer,Guangxi* [Kwangsi]
+10230876,Huangyen Pb/Zn Mine,121.2492,28.5823,"Lead, Zinc",Producer,Zhejiang [Chekiang]
+10230886,Anqing Copper Mine,117.0326,30.5155,Copper,Producer,Anhui [Anhwei]
+10230897,Shijiangjun Copper Deposit,103.0339,26.2394,Copper,Unknown,Yunnan
+10230910,Gachun Ag/Zn/Pb Deposit,99.5598,31.1918,Silver,Prospect,Sichuan [Szechwan]
+10230944,Yuantan Iron Mine,113.4995,23.4994,Iron,Producer,Guangdong [Kwangtung]
+10230961,Dongxiang Copper Mine,116.7993,28.299,Copper,Producer,Jiangxi [Kiangsi]
+10230962,Yangquan Bauxite Mine,113.8327,37.5817,Aluminum,Producer,Shanxi [Shansi]
+10230968,Taochong Ti/Magnetite Mine,117.9993,30.9988,Iron,Producer,Anhui [Anhwei]
+10230977,Nanchong Phosphate Mine,116.116,30.1488,Phosphorus-Phosphates,Producer,Anhui [Anhwei]
+10230982,Erdaogou Gold Mine,120.4869,41.9254,Gold,Producer,Liaoning
+10230992,Huangsha Tungsten Mine,115.3994,25.9992,"Molybdenum, Tungsten",Prospect,Jiangxi [Kiangsi]
+10230993,Shihlu Iron Mine,109.4996,19.4997,Iron,Producer,Hainan
+10230994,Luku Iron Mine,102.115,28.2942,Iron,Producer,Sichuan [Szechwan]
+10230996,Qinling Gold Mine,110.5187,34.5699,Gold,Producer,Henan [Honan]
+10231026,Yulong Copper Deposit,97.7727,31.444,Copper,Unknown,
+10231031,Wushan Copper Mine,115.7994,29.7989,Copper,Producer,Jiangxi [Kiangsi]
+10231043,Wenquan Phosphate Mine,106.8329,27.249,Phosphorus-Phosphates,Producer,Guizhou [Kweichow]
+10231051,Hohsipu Iron Mine,114.4994,30.4988,Iron,Producer,Hubei [Hupeh]
+10231061,Niuchang Iron Mine,101.7945,27.3765,Iron,Prospect,Sichuan [Szechwan]
+10231071,Pachieh Iron Mine,102.4997,24.4992,Iron,Producer,Yunnan
+10231126,Nanhegou Copper Deposit,111.6994,35.1485,Copper,Unknown,Shanxi [Shansi]
+10231151,Shaxi Copper Deposit,116.8174,31.1799,Copper,Unknown,Anhui [Anhwei]
+10231160,Xizang Plateau Chromium Operations,85.5002,32.9986,"Chromium, Chromium, Ferrochrome",Unknown,Xizang* (Tibet)
+10231164,Panshi Graphite Deposit,125.9656,42.9315,Graphite,Producer,Jilin [Kirin]
+10231170,Handaqi Gold Mine,126.1821,50.298,Gold,Producer,Heilongjiang [Heilungkiang]
+10231207,Wengyan Tungsten Mine,113.8327,24.5993,Tungsten; Bismuth,Producer,Guangdong [Kwangtung]
+10231211,Yinmin Copper Deposit,103.0339,26.2394,Copper,Unknown,Yunnan
+10231230,Wolung Iron Mine,123.499,41.4982,Iron,Unknown,Liaoning
+10231238,Lala Copper/Polymetallic Mine,102.2497,26.6824,Copper,Producer,Sichuan [Szechwan]
+10231247,Liuzhuang Chromium Mine,113.3994,32.3654,Chromium,Prospect,Henan [Honan]
+10231262,Chuanchou Antimony Deposit,110.9995,25.4992,Antimony,Unknown,Guangxi* [Kwangsi]
+10231330,Lingxiang Iron Mine,114.9494,30.0821,Iron,Producer,Hubei [Hupeh]
+10231339,Wuzhuang Titanium Mine,110.3662,18.7165,"Zirconium, Titanium",Producer,Hainan
+10231342,Xiqiu Copper Deposit,120.6689,29.9214,Copper,Unknown,Zhejiang [Chekiang]
+10231358,Tashui Iron Mine,104.4997,29.4989,Iron,Producer,Sichuan [Szechwan]
+10231374,Linchuan Barite Deposit,116.0161,28.0323,Barium-Barite,Unknown,Jiangxi [Kiangsi]
+10231423,Laiyuan Molyebdenum Deposit,114.6993,39.365,Molybdenum,Prospect,Hebei [Hopeh]
+10231430,Shizishan Copper Deposit,102.0929,24.8464,Copper,Unknown,Yunnan
+10231460,Yimen County Copper Mine,102.1497,24.6659,Copper,Producer,Yunnan
+10231470,Chingning Iron Mine,119.4993,28.499,Iron,Producer,Zhejiang [Chekiang]
+10232341,Bao-Tou Iron Operations,109.9661,41.7648,Iron,Producer,Nei Mongol* (Inner Mongolia)
+10232407,Lishu Manganese Mine,124.499,43.4982,Manganese,Producer,Jilin [Kirin]
+10232417,Xiaojie Iron Mine,102.8897,26.5899,Iron,Prospect,Sichuan [Szechwan]
+10239116,Anning Phosphate Plant,102.483,24.9159,Phosphorus-Phosphates,Prospect,Yunnan
+10239268,Jixi Graphite Deposit,130.9988,45.2815,Graphite,Producer,Heilongjiang [Heilungkiang]
+10239301,Fankou Pb/Zn Mine,113.5994,25.0992,"Zinc, Lead",Producer,Guangdong [Kwangtung]
+10239596,Tiehshanchang Iron Mine,116.4994,24.4993,Iron,Producer,Guangdong [Kwangtung]
+10239626,Wangchiatang Iron Mine,102.4997,25.4992,Iron,Producer,Yunnan
+10239756,Liancheng Pb/Zn Mine,116.6661,25.6659,"Zinc, Lead",Producer,Fujian [Fukien]
+10239757,Kaiyang Phosphate Mine,106.9163,27.049,Phosphorus-Phosphates,Producer,Guizhou [Kweichow]
+10255642,Tangganshan Manganese Mine,111.6662,27.8323,Manganese,Producer,Hunan
+10255654,Fengcheng County Gold Operations,112.6661,40.3982,Gold,Producer,Liaoning
+10255670,Quinhuangdao Phosphate Plant,119.5992,39.915,Phosphorus-Phosphates,Producer,Hebei [Hopeh]
+10255695,Hunchun Gold Mine,130.7321,42.9197,Gold,Producer,Jilin [Kirin]
+10255716,Tonglushan Copper Mine,114.4994,29.6322,"Copper; Molybdenum, Iron, Indium, Gold, Cobalt, Silver",Producer,Hubei [Hupeh]
+10255723,Majianao Iron Mine,114.3993,36.5984,Iron,Producer,Hebei [Hopeh]
+10255765,Tongshankou Copper Mine,114.7994,29.9989,Copper; Iron,Producer,Jiangsu [Kiangsu]
+10255766,Suichang Gold Mine,119.2818,28.5546,Gold,Producer,Zhejiang [Chekiang]
+10255771,Durngoi Copper Deposit,100.2379,34.3343,Copper,Unknown,Qinghai [Tsinghai]
+10255787,Dashihe Iron Mine,116.4993,40.2482,Iron,Producer,Beijing** [Peking]
+10255792,Limu Tin Mine,110.7995,24.8492,Tin,Unknown,Guangxi* [Kwangsi]
+10255816,Yangian Shan Iron Mine,122.949,41.115,Iron,Producer,Liaoning
+10255824,Talung Iron Ore Deposit,126.4989,41.4983,Iron,Unknown,Jilin [Kirin]
+10255830,Zhongtiaoshan Copper Mine,111.6494,35.3152,"Copper; Silver, Molybdenum, Gold, Cobalt",Producer,Shanxi [Shansi]
+10255859,Huangshandong Copper Deposit,94.7393,42.285,"Copper, Nickel",Unknown,Xinjiang* [Sinkiang]
+10255867,Xilin Zinc Deposit,129.332,47.4981,Zinc,Unknown,Heilongjiang [Heilungkiang]
+10255926,Luanchuan County Gold Operations,111.4994,34.6985,Gold,Producer,Henan [Honan]
+10255970,Shilu Copper Deposit,111.6423,22.2131,Copper,Producer,Guangdong [Kwangtung]
+10255977,Suizhong Chromium Mine,120.3491,40.3483,Chromium,Prospect,Liaoning
+10255979,Kunyang Phosphate Mine,102.5497,24.6992,Phosphorus-Phosphates,Producer,Yunnan
+10255984,Yangjiatan Tungsten Deposit,111.7328,27.4657,Tungsten,Unknown,Hunan
+10256007,Boin Sum Copper Deposit,112.7076,42.2462,Copper,Unknown,Nei Mongol* (Inner Mongolia)
+10256017,Aning Fe/Ti/V Mine,101.9998,26.7547,"Iron, Vanadium, Titanium",Prospect,Sichuan [Szechwan]
+10256018,Tachishan Tungsten Mine,114.3327,24.416,"Tungsten, Nickel",Producer,Jiangxi [Kiangsi]
+10256022,Tianbaoshan Copper Deposit,128.9655,42.9149,Copper,Producer,Jilin [Kirin]
+10256024,Guizhou Bauxite Mine,106.7163,26.5824,Aluminum,Prospect,Guizhou [Kweichow]
+10256035,Fushun Zinc Mine,123.899,41.8315,Zinc,Producer,Liaoning
+10256056,Shitouzui Copper Deposit,114.9994,30.0769,"Copper, Iron",Unknown,Hebei [Hopeh]
+10256060,Tangshan Bauxite Mine,118.1825,39.6316,Aluminum,Producer,Hebei [Hopeh]
+10256091,Yingdongpo Gold Mine,113.4116,32.5409,Gold,Producer,Henan [Honan]
+10256110,Huili Pb/Zn Mine,102.2497,26.6658,"Zinc, Lead",Prospect,Sichuan [Szechwan]
+10256135,Honghuagou Gold Mine,118.7992,42.3382,Gold,Producer,Nei Mongol* (Inner Mongolia)
+10256139,Shangping Tungsten Mine,115.4827,25.8992,Tungsten,Producer,Jiangxi [Kiangsi]
+10256190,Yaokanghsien Tungsten Mine,113.3827,25.5992,Tungsten,Producer,Hunan
+10256205,Xiaotieshan Copper Mine,104.1663,37.4983,Copper,Producer,Gansu [Kansu]
+10256217,Yixingzhai Gold Mine,113.1994,39.1983,Gold,Producer,Shanxi [Shansi]
+10256219,Shirengou Iron Mine,117.8992,40.1983,Iron,Producer,Hebei [Hopeh]
+10256221,Lufeng Iron Mine,102.4997,25.4992,Iron,Producer,Yunnan
+10256225,Lichu Iron Deposit,120.4992,29.4989,Iron,Producer,Zhejiang [Chekiang]
+10256236,Dalongshan Tungsten Mine,114.2994,25.5325,"Molybdenum, Tungsten",Producer,Jiangxi [Kiangsi]
+10256240,Xihaushan Tungsten Mine,114.1661,25.4992,"Tungsten, Tin, Copper; Bismuth",Producer,Jiangxi [Kiangsi]
+10256282,Damingshan Tungsten Mine,110.7495,24.8325,"Tungsten, Copper, Tin, Zinc",Prospect,Guangxi* [Kwangsi]
+10256294,Changpo Pb/Zn/Sn Mine,106.9996,24.9992,"Lead, Zinc",Producer,Guangxi* [Kwangsi]
+10256302,Tungkuan Iron Deposit,119.4993,29.4989,Iron,Producer,Zhejiang [Chekiang]
+10256322,Changba Pb/Zn Mine,105.6663,33.7486,"Zinc, Lead",Producer,Nei Mongol* (Inner Mongolia)
+10256330,O-Shan Iron Mine,102.4997,24.4992,Iron,Producer,Yunnan
+10256369,Wangjiazhuang Copper Deposit,121.1433,37.4787,Copper,Unknown,Shandong [Shantung]
+10263616,Tushan Antimony Mine,107.4996,25.4992,Antimony,Unknown,Guizhou [Kweichow]
+10263704,Longyan Iron Mine,114.9993,40.4982,Iron,Producer,Hebei [Hopeh]
+10263705,Jinshandian Iron Mine,114.9494,30.0821,Iron,Producer,Hubei [Hupeh]
+10264094,Chibaisong Copper Deposit,125.8846,41.7039,"Copper, Nickel",Unknown,Jilin [Kirin]
+10264130,Magushan Copper Deposit,118.9251,31.0144,"Copper, Molybdenum",Unknown,Anhui [Anhwei]
+10264158,Laojenkou Pb/Zn Mine,125.499,41.4983,"Lead, Zinc",Producer,Liaoning
+10264267,Tiehshan Iron Mine,114.4994,30.4988,Iron,Producer,Hubei [Hupeh]
+10280130,Bejieshan Iron Mine,102.6528,28.7,Iron,Prospect,Sichuan [Szechwan]
+10280182,Qinjia Copper Deposit,106.721,23.1291,Copper,Unknown,Guangxi* [Kwangsi]
+10280187,Luoxue Copper Deposit,103.0339,26.2394,Copper,Unknown,Yunnan
+10280213,Jingxiang Phosphate Mine,113.0827,31.0321,Phosphorus-Phosphates,Producer,Hubei [Hupeh]
+10280218,Gongpengzi Copper Deposit,127.6188,45.3981,Copper,Unknown,Heilongjiang [Heilungkiang]
+10280223,Longkou City Gold Operations-4,120.2992,37.5984,Gold,Producer,Shandong [Shantung]
+10280230,Chintinging Iron Mine,121.4992,29.4989,Iron,Producer,Zhejiang [Chekiang]
+10280291,Taoling Pb/Zn Mine,112.2995,27.8323,"Lead, Zinc",Producer,Hunan
+10280305,Xinqiao Copper Deposit,117.9993,30.8971,Copper,Unknown,Anhui [Anhwei]
+10280311,Harquin County Gold Operations,118.5992,41.8982,Gold,Producer,Nei Mongol* (Inner Mongolia)
+10280337,Zijinshan Copper Deposit,116.4991,25.2317,Copper,Unknown,Fujian [Fukien]
+10280364,Panjiachong Pb/Zn Mine,112.9995,26.9991,"Lead, Zinc",Producer,Hunan
+10280399,Bulangt Phosphate Mine,109.4828,41.4982,Phosphorus-Phosphates,Producer,Nei Mongol* (Inner Mongolia)
+10280404,Hei Shao Tou/Bai Yun He Pe Mill F,109.0828,41.9148,Fluorine-Fluorite,Producer,Nei Mongol* (Inner Mongolia)
+10280409,Shadai Pb/Zn Mine,102.8197,29.1122,"Lead, Zinc",Producer,Sichuan [Szechwan]
+10280415,Wulaga Gold Operation,130.2631,48.3698,Gold,Producer,Heilongjiang [Heilungkiang]
+10280443,Shizishan Copper Mine,117.7826,30.9321,Copper,Producer,Anhui [Anhwei]
+10280482,Haojiahe Copper Deposit,101.6267,25.3867,Copper,Unknown,Yunnan
+10280493,Lungtung Iron Mine,114.4994,30.4988,Iron,Producer,Hubei [Hupeh]
+10280511,Doxia Samdo Copper Deposit,97.9446,31.1315,Copper,Unknown,
+10280514,Baishui Gold Mine,105.1996,32.4986,Gold,Producer,Sichuan [Szechwan]
+10280528,Hochiakou Pb/Zn Mine,125.499,41.4983,"Lead, Zinc",Producer,Liaoning
+10280562,Pingdu Gold Mine,119.9159,36.7485,Gold,Producer,Shandong [Shantung]
+10280664,Jin Antimony Mine,103.9997,30.9988,Antimony,Producer,Sichuan [Szechwan]
+10280678,Liuju Copper Deposit,101.3673,25.968,Copper,Unknown,Yunnan
+10280686,Gangou Strontium Deposit,106.3113,29.9077,Strontium,Producer,Sichuan [Szechwan]
+10280696,"Pong Lai Mines, Xian Shan Mill F",121.4158,37.4151,Fluorine-Fluorite,Producer,Shandong [Shantung]
+10280756,Lanjian Iron Mine,101.7331,26.5324,Iron,Producer,Sichuan [Szechwan]
+10280796,Guanyinshan Iron Mine,104.7997,26.4991,Iron,Producer,Guizhou [Kweichow]
+10280812,Meitang Iron Mine,111.4995,27.499,Iron,Producer,Hunan
+10280814,Chifeng City Gold Operations,118.8992,42.1982,Gold,Producer,Nei Mongol* (Inner Mongolia)
+10280865,Shihtzushan Iron Mine,114.4994,30.4988,Iron,Producer,Hubei [Hupeh]
+10280963,Tongguanshan Copper Mine,117.8796,31.0341,Copper,Producer,Anhui [Anhwei]
+10281060,Wulungpei Manganese Mine,124.499,40.4983,Manganese,Producer,Liaoning
+10288276,Shizhuyuan Polymetallic Mine,113.1994,25.7659,"Bismuth, Fluorine-Fluorite, Molybdenum, Tin, Tungsten",Prospect,Hunan
+10288335,Haikou Phosphate Mine,102.583,24.7659,Phosphorus-Phosphates,Producer,Yunnan
+10303733,Qahar Youyi Zhong County Gold Op.,112.5994,41.2982,Gold,Producer,Nei Mongol* (Inner Mongolia)
+10303815,Tiehmenkan Iron Mine,114.4994,30.4988,Iron,Producer,Hubei [Hupeh]
+10303921,Xinlonggou Gold Mine,131.532,46.6981,Gold,Producer,Heilongjiang [Heilungkiang]
+10303932,Damao Phosphate Mine,109.6496,18.4165,Phosphorus-Phosphates,Producer,Hainan
+10303961,Tashihmen Iron Mine,114.4994,30.4988,Iron,Producer,Hubei [Hupeh]
+10303971,Heihe Gold Operation,127.3987,50.198,Gold,Producer,Heilongjiang [Heilungkiang]
+10303975,Makeng Fe/Mn Deposit,117.4993,25.4992,Iron,Producer,Fujian [Fukien]
+10303986,Taojiang Manganese Mine,112.0828,28.499,Manganese,Producer,Hunan
+10304000,Qibaoshan Cu/Pb/Zn Mine,110.2995,26.2991,"Copper, Lead, Zinc",Producer,Hunan
+10304016,Pangushan Tungsten Mine,115.4994,25.8325,"Tungsten, Bismuth",Producer,Jiangxi [Kiangsi]
+10304023,Baishantang Copper Deposit,99.5115,40.6185,Copper,Unknown,Gansu [Kansu]
+10304055,Chungshan Iron Mine,118.4993,30.4988,Iron,Producer,Anhui [Anhwei]
+10304056,Xuanhua County Gold Operations,114.9993,40.3982,Gold,Producer,Hebei [Hopeh]
+10304090,Zhanggongling Gold Mine,111.5162,24.416,Gold; Silver,Producer,Guangxi* [Kwangsi]
+10304092,Huanan Gold Operation,131.032,46.1981,Gold,Producer,Heilongjiang [Heilungkiang]
+10304139,Fenglin Copper Deposit,116.5949,28.3193,Copper,Unknown,Jiangxi [Kiangsi]
+10304140,Wuchuan Gold Mine,111.4994,40.7482,Gold,Producer,Nei Mongol* (Inner Mongolia)
+10304142,Jinchanggoulian Gold Mine,120.2916,41.9565,Gold,Producer,Nei Mongol* (Inner Mongolia)
+10304160,Fengtai Phosphate Mine,116.7493,32.6654,Phosphorus-Phosphates,Producer,Anhui [Anhwei]
+10304189,Duobaoshan Copper Mine,125.0821,49.0813,Copper; Molybdenum,Producer,Heilongjiang [Heilungkiang]
+10304193,Yuquangling Iron Mine,114.3993,36.5984,Iron,Producer,Hebei [Hopeh]
+10304203,Zhongxiang Phosphate Mine,112.3994,31.1821,Phosphorus-Phosphates,Producer,Hubei [Hupeh]
+10304211,Chiaoyushan Iron Mine,118.4993,30.4988,Iron,Producer,Anhui [Anhwei]
+10304216,Gushan Ti/Magnetite Mine,118.4993,31.3988,Iron,Producer,Anhui [Anhwei]
+10304341,Lianhuashan Copper Deposit,121.699,45.5148,Copper,Unknown,Nei Mongol* (Inner Mongolia)
+10304406,Ximaanshan Copper Deposit,116.9362,30.6238,Copper,Unknown,Anhui [Anhwei]
+10304416,Qinglong County Gold Operations,118.8992,40.3983,Gold,Producer,Hebei [Hopeh]
+10304444,Yushiwa Iron Mine,114.3993,36.5984,Iron,Producer,Hebei [Hopeh]
+10304454,Hetai Gold Mine,112.1945,22.9311,Gold,Producer,Guangdong [Kwangtung]
+10304466,Kumaling Pb/Zn Mine,125.499,41.4983,"Lead, Zinc",Producer,Liaoning
+10304478,Laizhou Gold Operations,119.8992,36.0985,Gold,Producer,Shandong [Shantung]
+10304489,Sertang Copper Deposit,99.8259,35.2346,Copper,Unknown,Qinghai [Tsinghai]
+10304576,Tongguan Phosphoric Acid Plant,103.183,26.0824,Phosphorus-Phosphates,Producer,Yunnan
+10304580,Dacun Copper Deposit,101.3665,26.1619,Copper,Unknown,Yunnan
+10304583,Dongtongyu Gold Mine,110.1995,34.3985,Gold,Producer,Shaanxi [Shensi]
+10304589,Wuyi Pb/Zn Mine,102.948,27.5623,Zinc,Producer,Sichuan [Szechwan]
+10304643,Cangshang Gold Mine,119.8992,37.0984,Gold,Producer,Shandong [Shantung]
+10304658,Ssulin Antimony Deposit,107.4996,23.4993,Antimony,Unknown,Guangxi* [Kwangsi]
+10304721,Lienping Iron Mine,114.4994,24.4993,Iron,Producer,Guangdong [Kwangtung]
+10304725,Hsia-Niutung Iron Mine,110.4995,22.4994,Iron,Producer,Guangdong [Kwangtung]
+10304735,Wulian County Gold Operations,119.1992,35.6985,Gold,Producer,Shandong [Shantung]
+10304751,Tepao Antimony Deposit,106.4996,23.4993,Antimony,Unknown,Guangxi* [Kwangsi]
+10304802,Jinduicheng Molybdenum Mine,109.9495,34.3318,Molybdenum,Producer,Shaanxi [Shensi]
+10304809,Chaiheng Antimony Mine,105.4997,24.4992,Antimony,Unknown,Guizhou [Kweichow]
+10304886,Xinhun Molybdenum Mine,120.4491,41.5482,Molybdenum,Producer,Liaoning
+10304909,Wenshan Tin Deposit,104.533,23.3493,Tin,Producer,Yunnan
+10304946,Tiantaishan Phosphate Mine,107.0329,33.0819,Phosphorus-Phosphates,Producer,Shaanxi [Shensi]
+10304953,Baizhangzi Gold Mine,118.9992,40.7401,Gold,Producer,Liaoning
+10304961,Sanchahe Rare Earth Mine,101.9739,28.4875,REE,Producer,Sichuan [Szechwan]
+10304965,Takuan Iron Mine,103.4997,27.499,Iron,Producer,Yunnan
+10304992,Zhaoyuan County Gold Operations-17,120.3992,37.2984,Gold,Producer,Shandong [Shantung]
+10305008,Panzhihua Ti-Magnetite Operation,101.8331,26.5491,Titanium; Vanadium,Producer,Sichuan [Szechwan]
+10305011,Lengshuiqing Nickel Mine,101.5748,26.7944,Nickel,Producer,Sichuan [Szechwan]
+10305089,Zhangla Gold Mine,103.7022,32.7486,Gold,Producer,Sichuan [Szechwan]
+10305125,Tse Jiangjing Copper Mine,102.3664,26.2824,Copper,Producer,Yunnan
+10305177,Jinjiahe Phosphate Mine,106.1496,32.332,Phosphorus-Phosphates,Producer,Shaanxi [Shensi]
+10305180,Chinning Iron Mine,102.4997,24.4992,Iron,Producer,Yunnan
+10305187,Qixia County Gold Operations,120.7992,37.2984,Gold,Producer,Shandong [Shantung]
+10305192,Rushan County Gold Operations-8,121.4991,36.8984,Gold,Producer,Shandong [Shantung]
+10305497,Yuhang Mn/Fe Deposit,119.4993,30.4988,"Iron, Manganese",Producer,Zhejiang [Chekiang]
+60000431,Dayu District,114.3161,25.4659,"Molybdenum, Tungsten, Copper, Bismuth, Tin",Producer,Jiangxi [Kiangsi]
+60000465,Qaidam Basin,94.9999,37.4983,"Gypsum-Anhydrite, Boron-Borates, Potassium, Halite; Sodium Sulfate",Producer,Qinghai [Tsinghai]
+60000488,Qarhan Salt Plain,94.9999,37.9983,"Potassium, Sodium Sulfate, Boron-Borates; Lithium",Prospect,Qinghai [Tsinghai]
+60000546,Hohot,111.6161,40.8149,Graphite,Producer,Nei Mongol* (Inner Mongolia)
+60000547,Shandong Peninsula,120.3159,37.0317,Graphite,Producer,Shandong [Shantung]
+60000548,Honan Deposits,113.8827,32.4987,Graphite,Producer,Henan [Honan]
+60000549,Hunan,112.9995,25.9992,Graphite,Producer,Hunan
+60000567,Hsiangtan Deposits,112.9161,27.8323,Manganese,Producer,Hunan
+60000568,Leiping District,109.4996,23.4993,Manganese,Producer,Guangxi* [Kwangsi]
+60000569,Tsunyi District,106.4996,27.499,Manganese,Producer,Guizhou [Kweichow]
+60000570,Wafangtzu District,121.9991,39.5816,Manganese,Producer,Liaoning
+60000699,Feng-T'Ai,116.6326,32.7154,Phosphorus-Phosphates,Producer,Anhui [Anhwei]
+60000700,Tung Hai,119.1159,34.5819,Phosphorus-Phosphates,Producer,Jiangsu [Kiangsu]
+60000701,Chingshan,113.0827,31.0155,Phosphorus-Phosphates,Producer,Hubei [Hupeh]
+60000702,Kunming,102.683,25.0659,Phosphorus-Phosphates,Producer,Yunnan
+60000703,Chanchiang,110.3328,21.1662,Phosphorus-Phosphates,Producer,Guangdong [Kwangtung]
+60000704,Haikou,102.5164,24.7492,Phosphorus-Phosphates,Producer,Yunnan
+60000705,Chingping,103.3497,28.3156,Phosphorus-Phosphates,Producer,Sichuan [Szechwan]
+60000719,Koktokay,89.6168,47.2479,"Niobium (Columbium), Cesium, Garnet, Beryllium, Mica, Quartz, Lithium, Tantalum",Producer,Xinjiang* [Sinkiang]
+60000750,Beihai,109.0996,21.4828,Zirconium,Producer,Guangxi* [Kwangsi]
+60000751,Guangdong District,110.3995,21.1995,Zirconium,Producer,Guangdong [Kwangtung]
+60000775,Maanshan,118.5826,31.7821,Vanadium,Past Producer,Anhui [Anhwei]
+60000778,Sai-Lao Deposit,110.5995,19.2497,Zirconium,Producer,Guangdong [Kwangtung]
+60000779,Wuzhaung,110.3662,18.7165,Zirconium,Producer,Guangdong [Kwangtung]
+60000780,Xun Jiang Deposit,110.8328,23.4993,Zirconium,Prospect,Guangxi* [Kwangsi]
+60000962,Tao District,117.6692,41.1482,"Cobalt, Palladium, Platinum, Copper",Past Producer,
+60000963,Ma District,98,38,"Copper, Platinum, Palladium, Gold",Past Producer,
+60000964,Hung District,117.3292,41.1682,"Palladium, Copper, Platinum",Past Producer,

@@ -1,0 +1,109 @@
+{
+  "archiveURL": "https://ndownloader.figshare.com/files/53003342",
+  "archiveSha256": "14f765fce12d82840b5819b76779852f4e4c58a0e1e7667edd21255e5f36a24c",
+  "mergeCodeSHA": "80d9f06d49f66f907ea0afc3b25f0a2c2fed34178c6854ffd667dc56a5d4e2b7",
+  "data": [
+    {
+      "id": "HKG",
+      "year": 2002,
+      "file": "Hongkong Macao & Taiwan/Hongkong/Table/HKG_2002_sec42_iots_noncomp.csv",
+      "sha256": "b8e8526c02c79e831e163edb777b35cc6d48e5b7cad75a7a8eabe0f0e5c8d271",
+      "rawSum": 1377668.1234365003,
+      "authorCNY100M": 13776.681234
+    },
+    {
+      "id": "HKG",
+      "year": 2007,
+      "file": "Hongkong Macao & Taiwan/Hongkong/Table/HKG_2007_sec42_iots_noncomp.csv",
+      "sha256": "7209bdae3a3995752b1e9bbd7db0b711d9bdfe705342f81c5de1da77762ff548",
+      "rawSum": 1610634.0685102504,
+      "authorCNY100M": 16106.340685
+    },
+    {
+      "id": "HKG",
+      "year": 2012,
+      "file": "Hongkong Macao & Taiwan/Hongkong/Table/HKG_2012_sec42_iots_noncomp.csv",
+      "sha256": "56937786743ec3ab96d81951dc85ed73833fbe2544fa5f95069cbeb75645a113",
+      "rawSum": 1659281.8982300693,
+      "authorCNY100M": 16592.818982
+    },
+    {
+      "id": "HKG",
+      "year": 2017,
+      "file": "Hongkong Macao & Taiwan/Hongkong/Table/HKG_2017_sec42_iots_noncomp.csv",
+      "sha256": "41d667b95fb9c7468e5cee0984472c450f799722f9eccfa9ecb2c674454a48ee",
+      "rawSum": 2305993.2887621336,
+      "authorCNY100M": 23059.932888
+    },
+    {
+      "id": "MAC",
+      "year": 2002,
+      "file": "Hongkong Macao & Taiwan/Macau/Table/MAC_2002_sec42_iots_noncomp.csv",
+      "sha256": "d476d98dfbb132b6993b28bf760ddc14cc3fff40532a6fd872af77360d00d6f3",
+      "rawSum": 55940.88963388179,
+      "authorCNY100M": 559.408896
+    },
+    {
+      "id": "MAC",
+      "year": 2007,
+      "file": "Hongkong Macao & Taiwan/Macau/Table/MAC_2007_sec42_iots_noncomp.csv",
+      "sha256": "aa4faf348b485721d59f3514b121b0074744a7f1f196fe4793434a1bf931d4ee",
+      "rawSum": 141490.74841282985,
+      "authorCNY100M": 1414.907484
+    },
+    {
+      "id": "MAC",
+      "year": 2012,
+      "file": "Hongkong Macao & Taiwan/Macau/Table/MAC_2012_sec42_iots_noncomp.csv",
+      "sha256": "8fefc395e23195285329ceba810e105a029ce794d9c4773258eae64b3d48e890",
+      "rawSum": 271313.28215019335,
+      "authorCNY100M": 2713.132822
+    },
+    {
+      "id": "MAC",
+      "year": 2017,
+      "file": "Hongkong Macao & Taiwan/Macau/Table/MAC_2017_sec42_iots_noncomp.csv",
+      "sha256": "53c9a97bccbbb19db023c23f02fc26c0328cd31894c365579642a517fb484f36",
+      "rawSum": 341718.7745613213,
+      "authorCNY100M": 3417.187746
+    },
+    {
+      "id": "TWN",
+      "year": 2002,
+      "file": "Hongkong Macao & Taiwan/Taiwan/Table/TWN_2002_sec42_iots_noncomp.csv",
+      "sha256": "f76033ccbcb232723f92c86b97d0777d92529676da0659a49498f2d0c5e24303",
+      "rawSum": 10599382.999997545,
+      "authorCNY100M": 22258.7043
+    },
+    {
+      "id": "TWN",
+      "year": 2007,
+      "file": "Hongkong Macao & Taiwan/Taiwan/Table/TWN_2007_sec42_iots_noncomp.csv",
+      "sha256": "48f59aa5fe76027dafbf3298fae8191d77825b2bb043370d2b650cca2cfef827",
+      "rawSum": 13190844.999990564,
+      "authorCNY100M": 27700.7745
+    },
+    {
+      "id": "TWN",
+      "year": 2012,
+      "file": "Hongkong Macao & Taiwan/Taiwan/Table/TWN_2012_sec42_iots_noncomp.csv",
+      "sha256": "74bac25367104e1e689fe507867421498345c0f29884ab3765933d4d3ba1b0aa",
+      "rawSum": 14546007.999997118,
+      "authorCNY100M": 30546.6168
+    },
+    {
+      "id": "TWN",
+      "year": 2017,
+      "file": "Hongkong Macao & Taiwan/Taiwan/Table/TWN_2017_sec42_iots_noncomp.csv",
+      "sha256": "6e06b030e02540fe14cfdbf53a47140877bc59cabc3ff8f8240ee779429d78b5",
+      "rawSum": 18054748.999994677,
+      "authorCNY100M": 37914.9729
+    }
+  ],
+  "evidence": [
+    "Wang et al. (2025), DOI:10.1038/s41597-025-04996-9, Methods Step 3, Fig. 7. Each economy is mapped to the corresponding mainland 42-sector benchmark classification; index meanings change by year. The final HMT SRIO layout contains one row of sector value added.",
+    "All twelve files have strictly sequenced 42 supply columns, 42 DOM + 42 IMP rows, then TOT_INT_INPUT, VA, TOT_INPUT. No ownership or four factor-income components present.",
+    "The official Merge.R in file 53003345 applies /100 for HKG/MAC and *.21/100 for TWN, while dividing mainland 10,000 CNY data by 10,000, so final units are 100 million current CNY. The HKG/MAC released files are in million CNY; TWN in million TWD. Taiwan is a whole-economy SRIO. Do not present .21 as observed annual FX.",
+    "Mainland exact per-year sector labels: original final Chongqing_MRIO.xlsx MRIO worksheet row 4 col F:AU with Chinese labels. 2017 S22 is other manufactured products and waste and scrap, S35/S36 are R&D/technical services; 2012 S22/S23/S24 use other manufactured products/waste and scrap/repair. The HKG yearly step2,3,4,5 R scripts work out separate 45-to-42 concordances."
+  ]
+}

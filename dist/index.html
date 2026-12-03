@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#172737">
+<meta name="description" content="在真实地形、经济、人口与遗产数据上，用六边形地图探索中国。">
+<title>山河志 · 中华文明地图集</title>
+<link rel="icon" href="assets/seal.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="explorer.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到地图</a>
+<header class="topbar">
+  <a class="brand" href="#atlas" aria-label="山河志，返回地图"><img src="assets/seal.svg" alt="" width="44" height="44"><span class="brand-type"><b>山河志</b><small>中华文明地图集</small></span></a>
+  <div class="national-yields" aria-label="全国文明产出"></div>
+  <nav class="primary" aria-label="主导航">
+    <button id="nav-map" class="active" aria-current="page"><i data-icon="map"></i><span>地图探索</span></button>
+    <button id="nav-advisors"><i data-icon="compass"></i><span>专题顾问</span></button>
+    <button id="nav-explorer"><i data-icon="book"></i><span>数据图鉴</span></button>
+  </nav>
+  <div class="head-tools">
+    <button id="search-open" class="search-open" aria-label="搜索城市、地区或地标"><i data-icon="search"></i><span>搜索地点</span><kbd>/</kbd></button>
+    <button id="sources-open" class="info-open" title="数据与说明" aria-label="数据与说明"><i data-icon="info"></i></button>
+  </div>
+</header>
+<main id="main">
+<div id="atlas" class="atlas">
+  <section class="map-pane" aria-label="中国六边形互动地图">
+     <div id="map" aria-label="可拖动、缩放的中国地图" tabindex="0"></div>
+     <div class="map-heading" aria-label="地图范围"><div class="map-heading-rule"><span></span> CHINA ATLAS</div><h1>中国全图</h1><button id="back-to-origin" type="button" hidden></button></div>
+     <div class="map-tools">
+       <button id="map-help" class="map-tool" title="操作帮助 (?)" aria-label="操作帮助">?</button>
+       <button id="share-map" class="map-tool" title="分享地图" aria-label="分享地图"><i data-icon="link"></i></button>
+       <button id="layers-toggle" class="map-tool layer-button" title="图层选项" aria-label="图层选项" aria-expanded="false" aria-controls="layers"><i data-icon="layers"></i></button>
+       <div id="layers" class="floating-panel" hidden><h3>图层显示</h3><div id="layer-options"></div></div>
+     </div>
+     <div id="mini-panel" hidden><svg id="mini-atlas" role="img" aria-label="全国小地图，点选可移动主图"></svg></div>
+     <div class="nav-tools" aria-label="地图缩放">
+       <button id="mini-toggle" class="map-tool" aria-label="全国小地图" title="全国小地图" aria-expanded="false"><i data-icon="globe"></i></button>
+       <button id="zoom-in" class="map-tool" title="放大" aria-label="放大"><i data-icon="plus"></i></button>
+       <button id="zoom-out" class="map-tool" title="缩小" aria-label="缩小"><i data-icon="minus"></i></button>
+       <button id="zoom-home" class="map-tool" title="全国视野" aria-label="全国视野"><i data-icon="fit"></i></button>
+     </div>
+     <div class="legend-box" id="legend-box"><button id="legend-toggle" aria-expanded="false"><i data-icon="legend"></i>图例<i data-icon="up"></i></button><div class="legend-content" id="legend-content" hidden></div></div>
+     <div class="map-bottom">
+       <div class="scale" aria-hidden="true"><span id="scale-label"></span><div id="scale-line"></div></div>
+       <div class="lens" role="group" aria-label="地图视角">
+         <button data-lens="terrain" class="active" aria-pressed="true"><i data-icon="mountain"></i><span>地形</span></button>
+         <button data-lens="elevation" aria-pressed="false"><i data-icon="contour"></i><span>海拔</span></button>
+         <button data-lens="spatialGDP" aria-pressed="false"><i data-icon="coins"></i><span>经济</span></button>
+         <button data-lens="population" aria-pressed="false"><i data-icon="people"></i><span>人口</span></button>
+       </div>
+     </div>
+     <button class="open-detail" id="open-detail"><i data-icon="book"></i><span>城市志</span></button>
+  </section>
+  <aside id="detail" class="detail" aria-label="选中地点详情"><div class="panel-head"><span><i data-icon="folio"></i><b id="panel-label">城市志</b></span><button id="collapse-detail" aria-label="收起档案" title="收起档案"><i data-icon="collapse"></i></button></div><div id="dossier" class="dossier"></div></aside>
+</div>
+<section id="explorer" hidden aria-label="数据图鉴"></section>
+<section id="advisors" hidden aria-label="专题顾问"></section>
+</main>
+<div class="statusbar"><span><i data-icon="hex"></i><span id="grid-status">六边形地图</span></span><span class="pointer-hint">拖动平移 · 滚轮缩放 · 点选查看档案</span><button id="sources-bottom"><i data-icon="database"></i>数据与来源</button></div>
+<dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-top"><div><div class="kicker" id="dialog-kicker"></div><h2 id="dialog-title"></h2></div><button id="dialog-close" aria-label="关闭" class="icon-button"><i data-icon="x"></i></button></div><div id="dialog-body"></div></dialog>
+<noscript>请启用 JavaScript 以查看六边形地图及数据图鉴。</noscript>
+<script src="icons.js"></script>
+<script src="data/geo.js"></script><script src="data/stats.js"></script><script src="data/places.js"></script>
+<script src="data/tint.js"></script>
+<script src="data/census.js"></script><script src="data/civ-city-grid.js"></script><script src="data/population-grid.js"></script><script src="data/belief.js"></script><script src="data/county-economics.js"></script><script src="data/registered-unemployment.js"></script><script src="data/city-industries.js"></script><script src="data/economy.js"></script><script src="data/themes.js"></script>
+<script src="data/facilities.js"></script><script src="data/minerals.js"></script><script src="data/campuses.js"></script><script src="data/parks.js"></script><script src="data/surface.js"></script><script src="data/rail.js"></script><script src="data/transport-network.js"></script>
+<script src="data/metros.js"></script><script src="data/metro-jobs.js"></script><script src="data/metro-gdp.js"></script><script src="data/metro-industries.js"></script><script src="data/metro-population-history.js"></script><script src="data/city-output.js"></script><script src="data/commuting.js"></script><script src="data/commuting-boundaries.js"></script><script src="data/livelihood.js"></script><script src="data/housing-stock.js"></script><script src="data/county-health.js"></script><script src="data/spatial-output.js"></script><script src="data/freight-modes.js"></script><script src="data/trade-value.js"></script><script src="data/rankings.js"></script><script src="data/research-latest.js"></script><script src="data/national-context.js"></script>
+<script src="yields.js"></script><script src="atlas.js"></script><script src="records.js"></script><script src="map.js"></script><script src="explorer.js"></script><script src="app.js"></script>
+</body></html>
